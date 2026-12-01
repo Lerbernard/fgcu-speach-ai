@@ -26,13 +26,22 @@ SET THESE AS SPACE SECRETS  (Settings -> Variables and secrets):
   ELEVENLABS_API_KEY
   SUPABASE_URL
   SUPABASE_KEY            (service_role / secret key)
+  SESSION_SECRET          REQUIRED: 32+ chars, same value as on Vercel
+                          (openssl rand -hex 32); the app will not start without it
   ALLOWED_ORIGINS        your Vercel URL, e.g. https://your-app.vercel.app
-  (optional) SUPABASE_TABLE, SUPABASE_ISSUES_TABLE, TURNSTILE_SECRET, SESSION_SECRET
+                          (default: https://fgcu-speach-ai.vercel.app,http://localhost:3000)
+  (optional) SUPABASE_TABLE, SUPABASE_ISSUES_TABLE, ADMIN_PASSWORD
+  (optional) REQUIRE_SESSION (default 1; set 0 only for local dev),
+             TRUSTED_PROXY_HOPS, LOG_XFF, SESSION_RATE_PER_MIN,
+             IP_RATE_PER_MIN, MAX_CONCURRENT_ASKS
+  TURNSTILE_SECRET is set on Vercel, not here: the backend /verify endpoint
+  is gone and Turnstile is checked by the Vercel route /api/verify.
 
 AFTER UPLOAD:
   - Space builds the Docker image (first build takes a few minutes).
-  - When live, open  https://<you>-<space>.hf.space/docs  to confirm.
-  - Put that URL into Vercel as  NEXT_PUBLIC_API_BASE  for the frontend.
+  - When live, open  https://<you>-<space>.hf.space/health  to confirm
+    (expects {"ok": true}). The API docs are disabled.
+  - Put the base URL (without /health) into Vercel as  NEXT_PUBLIC_API_BASE  for the frontend.
 
 NOTE ON VERSIONS:
   main.py here is the authoritative copy with the CORS + model-fallback edits.

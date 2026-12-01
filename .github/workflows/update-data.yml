@@ -28,7 +28,11 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
+      # create-pull-request authenticates with its own token input, so the
+      # updater steps never need the token in .git/config.
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-python@v5
         with:
@@ -38,10 +42,20 @@ jobs:
 
       - run: pip install -r updater/requirements.txt
 
+      # The input goes through env (never pasted into the script) and every
+      # word must be a known source name before it reaches the command line.
       - name: Run updater
+        env:
+          ONLY: ${{ inputs.only }}
         run: |
-          ONLY="${{ github.event.inputs.only }}"
+          set -f
           if [ -n "$ONLY" ]; then
+            for s in $ONLY; do
+              case "$s" in
+                pages|faculty|courses|descriptions|events|calendar) ;;
+                *) echo "::error::unknown source: only these are allowed: pages faculty courses descriptions events calendar"; exit 1 ;;
+              esac
+            done
             python updater/update.py --report updater/last_report.md --only $ONLY
           else
             python updater/update.py --report updater/last_report.md

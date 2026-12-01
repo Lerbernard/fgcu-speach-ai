@@ -20,6 +20,24 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Environment variables
+
+Set these in `.env.local` for local work and in the Vercel project settings for deploys.
+
+| Variable | What it does |
+| --- | --- |
+| `NEXT_PUBLIC_API_BASE` | Backend (Hugging Face Space) URL. Public, inlined at build time. |
+| `NEXT_PUBLIC_TURNSTILE_SITEKEY` | Turnstile site key. Public. |
+| `SESSION_SECRET` | **Required.** At least 32 characters and the same value as on the Space (`openssl rand -hex 32`). Without it `/api/verify` returns 500 `Server misconfigured`. Never prefix it with `NEXT_PUBLIC_`. |
+| `TURNSTILE_SECRET` | **Required in production.** Used only by the server route `app/api/verify/route.ts`. |
+| `TURNSTILE_ALLOWED_HOSTNAMES` | Comma-separated hostnames a Turnstile solve may come from (production and any preview host). |
+
+## Security notes
+
+- `/api/verify` is the only place Turnstile is checked; it issues the session token the app sends as `X-Session` on `/ask`, `/transcribe`, `/speak`, `/report` and `/feedback`. A 401 clears the stored session so Turnstile runs again.
+- `/speak` only accepts text with the `speak_sig` that `/ask` returned, so replays and voice auto-play pass that signature along.
+- The `/data` dashboard signs in through `/admin/login` and keeps only the 30 minute token in `sessionStorage`, never the password.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

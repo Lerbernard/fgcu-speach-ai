@@ -1,15 +1,27 @@
 "use client";
 
 // Ask the Eagle usage dashboard. Route: app/data/page.tsx
-// Password-gated: the password is verified server-side by the /admin endpoints,
-// so the Supabase data is never exposed without it. Set ADMIN_PASSWORD on the
-// backend (Hugging Face Space secret, or your local .env) to enable this page.
+// Password-gated: the password is exchanged once at /admin/login for a
+// short-lived (30 min) token, which is sent as a Bearer header to the /admin
+// endpoints. Only the token is kept (sessionStorage), never the password. Set
+// ADMIN_PASSWORD on the backend (Hugging Face Space secret, or your local .env)
+// to enable this page.
 
 import { useState, useEffect, useMemo, useCallback, useRef, Fragment, type FormEvent } from "react";
 import Link from "next/link";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_BASE || "http://localhost:8080";
 const PAGE_SIZE = 50;
+const TOKEN_KEY = "eagle_admin_token";
+
+// Spreadsheet apps evaluate cells that start with = + - @ (or a tab / CR) as
+// formulas, even inside quotes. Prefix those with ' so exported user text stays
+// plain text.
+function csvCell(s: string): string {
+  let v = String(s ?? "");
+  if (/^\s*[=+\-@]/.test(v) || /^[\t\r]/.test(v)) v = "'" + v;
+  return `"${v.replace(/"/g, '""')}"`;
+}
 
 type LogRow = {
   created_at: string;
@@ -248,26 +260,36 @@ export default function DataDashboard() {
   const [mounted, setMounted] = useState(false);
   const [theme, setTheme] = useState<"light" | "dark">("dark");
 
-  const load = useCallback(async (pw: string) => {
+  // Admin token from /admin/login ("adm.<exp>.<sig>"). Kept in a ref for
+  // requests and in sessionStorage so a reload in the same tab stays signed in.
+  const tokenRef = useRef("");
+
+  const clearToken = useCallback(() => {
+    tokenRef.current = "";
+    try { sessionStorage.removeItem(TOKEN_KEY); } catch {}
+  }, []);
+
+  const load = useCallback(async (token: string) => {
     setLoading(true);
     setError("");
     try {
+      const headers = { "Content-Type": "application/json", Authorization: `Bearer ${token}` };
       const [lr, ir] = await Promise.all([
-        fetch(`${API_BASE}/admin/logs`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ password: pw, limit: 3000 }),
-        }),
-        fetch(`${API_BASE}/admin/issues`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ password: pw, limit: 1000 }),
-        }),
+        fetch(`${API_BASE}/admin/logs`, { method: "POST", headers, body: JSON.stringify({ limit: 3000 }) }),
+        fetch(`${API_BASE}/admin/issues`, { method: "POST", headers, body: JSON.stringify({ limit: 1000 }) }),
       ]);
-      if (lr.status === 401) {
-        setError("Wrong password.");
+      if (lr.status === 401 || ir.status === 401) {
+        // Expired or revoked token: back to the login form.
+        clearToken();
         setAuthed(false);
-        try { sessionStorage.removeItem("eagle_admin_pw"); } catch {}
+        setRows([]);
+        setIssues([]);
+        setError("Your session expired. Please sign in again.");
+        setLoading(false);
+        return;
+      }
+      if (lr.status === 429) {
+        setError("Too many requests. Please wait a moment and try again.");
         setLoading(false);
         return;
       }
@@ -277,22 +299,53 @@ export default function DataDashboard() {
       setRows(ld.rows || []);
       setIssues(id.rows || []);
       setAuthed(true);
-      try { sessionStorage.setItem("eagle_admin_pw", pw); } catch {}
     } catch {
       setError("Couldn't reach the backend. Is it running, and is ADMIN_PASSWORD set?");
     }
     setLoading(false);
-  }, []);
+  }, [clearToken]);
+
+  // Exchange the password for a token. The password itself is never stored.
+  const login = useCallback(async (pw: string) => {
+    setLoading(true);
+    setError("");
+    try {
+      const r = await fetch(`${API_BASE}/admin/login`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password: pw }),
+      });
+      if (r.status === 401) { setError("Wrong password."); setLoading(false); return; }
+      if (r.status === 429) { setError("Too many failed attempts. Please try again later."); setLoading(false); return; }
+      if (!r.ok) throw new Error("login");
+      const d = await r.json();
+      if (typeof d.token !== "string" || !d.token) throw new Error("login");
+      tokenRef.current = d.token;
+      try { sessionStorage.setItem(TOKEN_KEY, d.token); } catch {}
+      setPassword("");
+    } catch {
+      setError("Couldn't reach the backend. Is it running, and is ADMIN_PASSWORD set?");
+      setLoading(false);
+      return;
+    }
+    await load(tokenRef.current);
+  }, [load]);
 
   useEffect(() => {
+    // Older builds kept the password itself here; remove it.
+    try { sessionStorage.removeItem("eagle_admin_pw"); } catch {}
     let saved = "";
-    try { saved = sessionStorage.getItem("eagle_admin_pw") || ""; } catch {}
+    try { saved = sessionStorage.getItem(TOKEN_KEY) || ""; } catch {}
     if (!saved) return;
+    // Skip a token that has already expired ("adm.<exp>.<sig>").
+    const exp = parseInt(saved.split(".")[1] || "", 10);
+    if (!exp || exp * 1000 <= Date.now()) { clearToken(); return; }
+    tokenRef.current = saved;
     // Defer the state update out of the effect body so it doesn't trip the
     // react-hooks/set-state-in-effect lint rule (cascading renders).
-    const id = setTimeout(() => { setPassword(saved); load(saved); }, 0);
+    const id = setTimeout(() => { load(saved); }, 0);
     return () => clearTimeout(id);
-  }, [load]);
+  }, [load, clearToken]);
 
   // Read the theme the no-flash script applied, and mark mounted so the
   // interactive UI only renders client-side. That avoids extension-induced
@@ -308,10 +361,10 @@ export default function DataDashboard() {
 
   function submit(e: FormEvent) {
     e.preventDefault();
-    if (password.trim()) load(password.trim());
+    if (password.trim()) login(password.trim());
   }
   function logout() {
-    try { sessionStorage.removeItem("eagle_admin_pw"); } catch {}
+    clearToken();
     setAuthed(false);
     setPassword("");
     setRows([]);
@@ -407,7 +460,7 @@ export default function DataDashboard() {
   const paged = filtered.slice(safePage * PAGE_SIZE, safePage * PAGE_SIZE + PAGE_SIZE);
 
   function exportCsv() {
-    const esc = (s: string) => `"${String(s ?? "").replace(/"/g, '""')}"`;
+    const esc = csvCell;
     const header = ["time", "device", "platform", "browser", "language", "rating", "question", "answer"];
     const lines = [header.join(",")];
     for (const r of filtered) {
@@ -464,6 +517,7 @@ export default function DataDashboard() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="Password"
+              autoComplete="current-password"
               autoFocus
             />
           </div>
@@ -486,7 +540,7 @@ export default function DataDashboard() {
         <button type="button" className="theme-toggle" onClick={toggleTheme} aria-label="Toggle light/dark">
           <span className="theme-thumb">{theme === "dark" ? <MoonIcon /> : <SunIcon />}</span>
         </button>
-        <button className="dash-btn dash-btn-ghost" onClick={() => load(password)} disabled={loading}>
+        <button className="dash-btn dash-btn-ghost" onClick={() => load(tokenRef.current)} disabled={loading}>
           {loading ? "…" : "Refresh"}
         </button>
         <button className="dash-btn dash-btn-ghost" onClick={exportCsv}>CSV</button>
@@ -767,6 +821,7 @@ function Style() {
       .dash-q { max-width: 480px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
       .dash-detail td { background: var(--bg); }
       .dash-detail div { margin: 3px 0; line-height: 1.5; }
+      .dash-detail div, .dash-table td { overflow-wrap: anywhere; }
       .dash-meta { font-size: 12px; margin-top: 6px; }
       .dash-empty { text-align: center; color: var(--text-dim); padding: 28px; }
       .dash-pager { display: flex; justify-content: center; align-items: center; gap: 6px; margin-top: 16px; flex-wrap: wrap; }

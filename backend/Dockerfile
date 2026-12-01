@@ -25,5 +25,7 @@ RUN pip install --no-cache-dir --upgrade pip \
 COPY --chown=user . .
 
 # Render provides $PORT; default to 7860 for local/other hosts.
-# Shell form so ${PORT} expands at runtime.
-CMD uvicorn main:app --host 0.0.0.0 --port ${PORT:-7860}
+# sh -c so ${PORT} expands at runtime; exec so uvicorn gets the stop signal.
+# --no-proxy-headers: main.py picks the client IP from X-Forwarded-For itself
+# (TRUSTED_PROXY_HOPS). The limits bound open connections and idle keep-alives.
+CMD ["sh", "-c", "exec uvicorn main:app --host 0.0.0.0 --port ${PORT:-7860} --no-proxy-headers --limit-concurrency 50 --timeout-keep-alive 5 --no-server-header"]
