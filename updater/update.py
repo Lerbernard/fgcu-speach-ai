@@ -25,12 +25,14 @@ import courses          # noqa: E402
 import descriptions     # noqa: E402
 import events           # noqa: E402
 import faculty          # noqa: E402
+import learning_hub     # noqa: E402
 import pages            # noqa: E402
 from common import Fetcher, load_manifest, load_state, save_state, now_iso  # noqa: E402
 
 SOURCES = {
     "pages": pages, "faculty": faculty, "courses": courses,
     "descriptions": descriptions, "events": events, "calendar": calendar_dates,
+    "learning_hub": learning_hub,
 }
 
 

@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "Sources to run (space-separated: pages faculty courses descriptions events calendar); empty = all"
+        description: "Sources to run (space-separated: pages faculty courses descriptions events calendar learning_hub); empty = all"
         required: false
         default: ""
 
@@ -52,8 +52,8 @@ jobs:
           if [ -n "$ONLY" ]; then
             for s in $ONLY; do
               case "$s" in
-                pages|faculty|courses|descriptions|events|calendar) ;;
-                *) echo "::error::unknown source: only these are allowed: pages faculty courses descriptions events calendar"; exit 1 ;;
+                pages|faculty|courses|descriptions|events|calendar|learning_hub) ;;
+                *) echo "::error::unknown source: only these are allowed: pages faculty courses descriptions events calendar learning_hub"; exit 1 ;;
               esac
             done
             python updater/update.py --report updater/last_report.md --only $ONLY

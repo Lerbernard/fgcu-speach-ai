@@ -114,9 +114,6 @@ pages:
 - url: https://www.fgcu.edu/eng/facultystaff/
   path: pages/engineering_faculty/www_fgcu_edu_eng_facultystaff.md
   mode: auto
-- url: https://www.fgcu.edu/eng/student-involvement/learning-hub/
-  path: pages/engineering_learning_support/learning_hub.md
-  mode: watch
 - url: https://www.fgcu.edu/eng/
   path: pages/engineering_main/www_fgcu_edu_eng.md
   mode: auto
@@ -358,6 +355,10 @@ course_descriptions:
 academic_calendar:
   url: https://www.fgcu.edu/academics/academiccalendar/
   dir: academic_calendar
+  mode: auto
+learning_hub:
+  url: https://www.fgcu.edu/eng/student-involvement/learning-hub/
+  path: pages/engineering_learning_support/learning_hub.md
   mode: auto
 events:
   url: https://www.fgcu.edu/eng/student-involvement/

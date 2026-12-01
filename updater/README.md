@@ -17,6 +17,7 @@ updater/
   descriptions.py     catalog course descriptions   -> data/course_descriptions/**
   events.py           WCE events calendar           -> data/pages/.../events/wce-*.md
   calendar_dates.py   academic calendar page        -> data/academic_calendar/upcoming-dates.md
+  learning_hub.py     Learning Hub hours/schedule   -> data/pages/engineering_learning_support/learning_hub.md
   common.py           HTTP, HTML->Markdown, safety checks
   build_manifest.py   one-time helper that produced sources.yaml
 ```
