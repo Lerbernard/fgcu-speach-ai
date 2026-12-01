@@ -7,7 +7,7 @@
 # --- web server ---
 fastapi==0.136.3
 uvicorn==0.48.0
-python-multipart==0.0.29     # required by FastAPI for the /transcribe file upload
+python-multipart==0.0.34     # required by FastAPI for the /transcribe file upload
 python-dotenv==1.2.2
 
 # --- HTTP (ElevenLabs /speak + Groq Whisper /transcribe calls) ---
