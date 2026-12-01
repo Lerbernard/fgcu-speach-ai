@@ -106,3 +106,50 @@ def test_profile_to_markdown_layout_and_section_order():
     assert body.index("- Software analytics") < body.index("**Memberships**") < body.index("- ACM")
     assert faculty.name_to_filename("Kagdi, Huzefa (Ph.D.)") == "kagdi_huzefa"
     assert faculty.name_to_filename("Al Suleh, Munir") == "al_suleh_munir"
+
+
+def test_learning_hub_page_to_schedule_file():
+    import learning_hub
+    from bs4 import BeautifulSoup
+    html = """<html><body>
+      <section class="two-thirds-container"><div class="col-sm-16">
+        <p>The Learning Hub, located in Holmes 203, is open Monday - Friday from 9 AM - 6 PM.</p>
+        <p style="display: none;"></p>
+        <p>Contact us at <a href="mailto:wceinfo@fgcu.edu">wceinfo@fgcu.edu</a>.&nbsp;</p>
+      </div></section>
+      <p class="h3">Supported Courses - Fall 2026</p>
+      <section class="horizontaltabs n_tabs"><ul class="nav nav-tabs">
+        <li><a data-toggle="tab" href="#Bio">Bioengineering</a></li>
+        <li><a data-toggle="tab" href="#Civil">Civil Engineering</a></li>
+        <li><a data-toggle="tab" href="#Env">Environmental Engineering</a></li>
+        <li><a data-toggle="tab" href="#"></a></li></ul>
+        <div class="tab-content">
+          <div id="Bio" class="tab-pane"><table><tbody>
+            <tr><td>Engineering Mechanics</td><td><p><strong>Tuesday</strong>: 10:30 AM - 3:30 PM</p></td></tr>
+            <tr><td>Computational Tools/ Data Science</td><td><p><strong>Monday:&nbsp;</strong>10 AM - 1:15 PM</p></td></tr>
+          </tbody></table></div>
+          <div id="Civil" class="tab-pane"><table><tbody>
+            <tr><td>Engineering Mechanics</td><td><p><strong>Monday:</strong> 9 AM - 4 PM</p></td></tr>
+          </tbody></table></div>
+          <div id="Env" class="tab-pane"><table><tbody>
+            <tr><td><p><span>Engineering Mechanics</span></p></td><td><p><strong>Monday:</strong> 9 AM - 4 PM</p></td></tr>
+          </tbody></table></div>
+        </div></section></body></html>"""
+    intro, term, programs = learning_hub.parse_page(BeautifulSoup(html, "html.parser"))
+    assert term == "Fall 2026"
+    assert [p for p, _ in programs] == ["Bioengineering", "Civil Engineering", "Environmental Engineering"]
+    assert intro[-1] == "Contact us at wceinfo@fgcu.edu."
+    titles = {"EGM 3420C": "Engineering Mechanics", "EGN 1041C": "Computational Tools & Data Sci",
+              "EGN 3441C": "Data Sci & Eng Sys Analysis", "BME 4211C": "Biomechanics"}
+    assert learning_hub.match_code("Computational Tools/ Data Science", titles) == "EGN 1041C"
+    assert learning_hub.match_code("Circuits", titles) is None
+    fellows = "## Learning Hub Student Fellows\n- A Student: senior."
+    old = "# The Learning Hub\n\nold text\n\n" + fellows + "\n"
+    out = learning_hub.render(intro, term, programs, titles, learning_hub.fellows_section(old), "https://x/")
+    assert "## Courses and Classes the Learning Hub Supports (Fall 2026)" in out
+    assert ("**Engineering Mechanics (EGM 3420C)**: areas: Bioengineering, Civil Engineering, "
+            "Environmental Engineering. For Bioengineering students, help is available "
+            "Tuesday: 10:30 AM - 3:30 PM. For Civil Engineering and Environmental Engineering "
+            "students, help is available Monday: 9 AM - 4 PM.") in out
+    assert out.rstrip().endswith("- A Student: senior.")
+    assert "\u2014" not in out

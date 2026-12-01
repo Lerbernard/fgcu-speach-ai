@@ -1,54 +1,56 @@
+<!-- source: https://www.fgcu.edu/eng/student-involvement/learning-hub/ -->
+
 # The Learning Hub
 
-The Learning Hub provides academic support and peer mentoring for U.A. Whitaker College of Engineering students in their engineering, computing, or construction classes.
+The Learning Hub, located in Holmes 203, is open Monday - Friday from 9 AM - 6 PM and is staffed with upper-level students called fellows. The Learning Hub fellows can assist you in your engineering, computing or construction management courses.
 
-Location: Holmes 203. Open Monday–Friday, 9 AM – 6 PM. Staffed by upper-level students called fellows who assist with engineering, computing, and construction management courses. Fellows are successful students, not professors or experts, and are not responsible for your final grade. Contact: 239-745-4310 or wceinfo@fgcu.edu.
+All Learning Hub fellows are successful students, but not professors or experts. They are a great resource but are not responsible for the final grade on an assignment or in the course. If you have any questions regarding the Learning Hub, please contact us at 239-745-4310 or wceinfo@fgcu.edu.
 
 ## Courses and Classes the Learning Hub Supports (Fall 2026)
 
-In Fall 2026 the Learning Hub supports these courses: Engineering Mechanics (EGM 3420C), Circuits for Bioengineers (BME 3506C), Computational Tools & Data Science (EGN 1041C), Intro to Computer Science (COP 1500), Programming I (COP 2006), Programming II (COP 3003), Data Structures (COP 3530), Construction Mechanics (BCN 2405C), Construction Estimating I (BCN 3611C), Construction Drawing (BCN 1251C), Engineering Fluid Mechanics (CWR 3201C), Civil Engineering Materials (CCE 3101C), and Environmental Chemistry (EES 3204C).
+In Fall 2026 the Learning Hub supports these courses: Engineering Mechanics (EGM 3420C), Circuits (BME 3506C), Computational Tools/ Data Science (EGN 1041C), Intro to Computer Science (COP 1500), Programming I (COP 2006), Programming II (COP 3003), Data Structures (COP 3530), Construction Mechanics (BCN 2405C), Estimating I (BCN 3611C), Construction Drawing (BCN 1251C), Engineering Fluid Mechanics (CWR 3201C), Civil Engineering Materials (CCE 3101C), Environmental Chemistry (EES 3204C).
 
 The Learning Hub currently offers help and tutoring with the following courses and classes. These are the classes the Learning Hub helps students with, and the times help is available:
 
-**Engineering Mechanics (EGM 3420C)**: areas: Bioengineering, Civil Engineering, Environmental Engineering. For Bioengineering students, help is available Tuesday 10:30 a.m.–3:30 p.m. and Thursday 10:30 a.m.–3:30 p.m. For Civil and Environmental Engineering students, help is available Monday 9 a.m.–4 p.m., Wednesday 9 a.m.–4 p.m., Thursday 3:30–6 p.m., and Friday 1–5 p.m.
+**Engineering Mechanics (EGM 3420C)**: areas: Bioengineering, Civil Engineering, Environmental Engineering. For Bioengineering students, help is available Tuesday: 10:30 AM - 3:30 PM; Thursday: 10:30 AM - 3:30 PM. For Civil Engineering and Environmental Engineering students, help is available Monday: 9 AM - 4 PM; Wednesday: 9 AM - 4 PM; Thursday: 3:30 PM - 6 PM; Friday: 1 PM - 5 PM.
 
-**Circuits (BME 3506C, Circuits for Bioengineers)**: area: Bioengineering. Help available Tuesday 10:30 a.m.–3:30 p.m. and Thursday 10:30 a.m.–3:30 p.m.
+**Circuits (BME 3506C)**: area: Bioengineering. Help available Tuesday: 10:30 AM - 3:30 PM; Thursday: 10:30 AM - 3:30 PM.
 
-**Computational Tools & Data Science (EGN 1041C)**: areas: Bioengineering, Civil Engineering, Environmental Engineering. Help available Monday 10 a.m.–1:15 p.m., Tuesday 11 a.m.–1 p.m. and 4–6 p.m., and Thursday 12:30–3 p.m.
+**Computational Tools/ Data Science (EGN 1041C)**: areas: Bioengineering, Civil Engineering, Environmental Engineering. Help available Monday: 10 AM - 1:15 PM; Tuesday: 11 AM - 1 PM / 4 PM - 6 PM; Thursday: 12:30 PM - 3 PM.
 
-**Intro to Computer Science (COP 1500)**: area: Computing & Software Engineering. Help available Monday 9 a.m.–5 p.m., Tuesday 9 a.m.–5 p.m., and Thursday 9 a.m.–6 p.m.
+**Intro to Computer Science (COP 1500)**: area: Computing & Software Engineering. Help available Monday: 9 AM - 5 PM; Tuesday: 9 AM - 5 PM; Thursday: 9 AM - 6 PM.
 
-**Programming I (COP 2006)**: area: Computing & Software Engineering. Help available Monday 9 a.m.–5 p.m., Tuesday 9 a.m.–5 p.m., and Thursday 9 a.m.–6 p.m.
+**Programming I (COP 2006)**: area: Computing & Software Engineering. Help available Monday: 9 AM - 5 PM; Tuesday: 9 AM - 5 PM; Thursday: 9 AM - 6 PM.
 
-**Programming II (COP 3003)**: area: Computing & Software Engineering. Help available Monday 9 a.m.–5 p.m., Tuesday 9 a.m.–5 p.m., and Thursday 9 a.m.–6 p.m.
+**Programming II (COP 3003)**: area: Computing & Software Engineering. Help available Monday: 9 AM - 5 PM; Tuesday: 9 AM - 5 PM; Thursday: 9 AM - 6 PM.
 
-**Data Structures (COP 3530)**: area: Computing & Software Engineering. Help available Monday 9 a.m.–5 p.m., Tuesday 9 a.m.–5 p.m., and Thursday 9 a.m.–6 p.m.
+**Data Structures (COP 3530)**: area: Computing & Software Engineering. Help available Monday: 9 AM - 5 PM; Tuesday: 9 AM - 5 PM; Thursday: 9 AM - 6 PM.
 
-**Construction Mechanics (BCN 2405C)**: area: Construction Management. Help available Monday 8 a.m.–3 p.m., Tuesday 10 a.m.–6 p.m., Wednesday 12–3 p.m., and Thursday 9 a.m.–4 p.m.
+**Construction Mechanics (BCN 2405C)**: area: Construction Management. Help available Monday: 8 AM - 3 PM; Tuesday: 10 AM - 6 PM; Wednesday: 12 - 3 PM; Thursday: 9 AM - 4 PM.
 
-**Estimating I (BCN 3611C, Construction Estimating I)**: area: Construction Management. Help available Monday 12–3 p.m., Tuesday 10 a.m.–1 p.m., Wednesday 12–3 p.m., and Thursday 9 a.m.–4 p.m.
+**Estimating I (BCN 3611C)**: area: Construction Management. Help available Monday: 12 - 3 PM; Tuesday: 10 AM - 1 PM; Wednesday: 12 - 3 PM; Thursday: 9 AM - 4 PM.
 
-**Construction Drawing (BCN 1251C)**: area: Construction Management. Help available Monday 8 a.m.–12 p.m. and Tuesday 3–6 p.m.
+**Construction Drawing (BCN 1251C)**: area: Construction Management. Help available Monday: 8 AM - 12 PM; Tuesday: 3 PM - 6 PM.
 
-**Engineering Fluid Mechanics (CWR 3201C)**: areas: Civil Engineering, Environmental Engineering. Help available Monday 3:15–6 p.m. and Wednesday 3:15–6 p.m.
+**Engineering Fluid Mechanics (CWR 3201C)**: areas: Civil Engineering, Environmental Engineering. Help available Monday: 3:15 - 6 PM; Wednesday: 3:15 - 6 PM.
 
-**Civil Engineering Materials (CCE 3101C)**: area: Civil Engineering. Help available Monday 6–8 p.m., Wednesday 6–8 p.m., and Friday 10 a.m.–12 p.m.
+**Civil Engineering Materials (CCE 3101C)**: area: Civil Engineering. Help available Monday: 6 PM - 8 PM; Wednesday: 6 PM - 8 PM; Friday: 10 AM - 12 PM.
 
-**Environmental Chemistry (EES 3204C)**: area: Environmental Engineering. Help available Monday 3:15–6 p.m., Wednesday 3:15–6 p.m., and Friday 10 a.m.–3 p.m.
+**Environmental Chemistry (EES 3204C)**: area: Environmental Engineering. Help available Monday: 3:15 - 6 PM; Wednesday: 3:15 - 6 PM; Friday: 10 AM - 3 PM.
 
 ## Quick Reference by Program
 
 These are the classes and courses the Learning Hub helps students with in Fall 2026, grouped by program:
 
-Bioengineering courses and classes supported: Engineering Mechanics (EGM 3420C), Circuits (BME 3506C), Computational Tools & Data Science (EGN 1041C).
+Bioengineering courses and classes supported: Engineering Mechanics (EGM 3420C), Circuits (BME 3506C), Computational Tools/ Data Science (EGN 1041C).
 
 Computing & Software Engineering courses and classes supported: Intro to Computer Science (COP 1500), Programming I (COP 2006), Programming II (COP 3003), Data Structures (COP 3530).
 
 Construction Management courses and classes supported: Construction Mechanics (BCN 2405C), Estimating I (BCN 3611C), Construction Drawing (BCN 1251C).
 
-Civil Engineering courses and classes supported: Engineering Mechanics (EGM 3420C), Engineering Fluid Mechanics (CWR 3201C), Civil Engineering Materials (CCE 3101C), Computational Tools & Data Science (EGN 1041C).
+Civil Engineering courses and classes supported: Engineering Mechanics (EGM 3420C), Engineering Fluid Mechanics (CWR 3201C), Civil Engineering Materials (CCE 3101C), Computational Tools/ Data Science (EGN 1041C).
 
-Environmental Engineering courses and classes supported: Environmental Chemistry (EES 3204C), Engineering Mechanics (EGM 3420C), Engineering Fluid Mechanics (CWR 3201C), Computational Tools & Data Science (EGN 1041C).
+Environmental Engineering courses and classes supported: Environmental Chemistry (EES 3204C), Engineering Mechanics (EGM 3420C), Engineering Fluid Mechanics (CWR 3201C), Computational Tools/ Data Science (EGN 1041C).
 
 ## Learning Hub Student Fellows
 - Carli Bell: senior in Environmental Engineering with a minor in Physics; president of Habitat for Humanity at FGCU; works with Kimley-Horn on stormwater design and master planning.
