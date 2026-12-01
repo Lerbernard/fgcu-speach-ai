@@ -292,9 +292,12 @@
   "list_count": 66
  },
  "last_run": {
-  "at": "2026-12-01T05:18:12+00:00",
-  "changed_files": 4,
+  "at": "2026-12-01T22:00:34+00:00",
+  "changed_files": 0,
   "errors": 0
+ },
+ "learning_hub": {
+  "last_checked": "2026-12-01T22:00:35+00:00"
  },
  "pages": {
   "pages/about_fgcu/www_fgcu_edu.md": {
@@ -1288,5 +1291,5 @@
    "url": "https://www.fgcu.edu/university-recreation-and-wellness/"
   }
  },
- "saved_at": "2026-12-01T05:20:04+00:00"
+ "saved_at": "2026-12-01T22:00:35+00:00"
 }
