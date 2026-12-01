@@ -7,9 +7,30 @@ import { TOPIC_ICONS, TOPIC_TEXT } from "./topics-i18n";
 // Point this at your backend. Set NEXT_PUBLIC_API_BASE in Vercel (e.g.
 // https://your-space.hf.space). Falls back to localhost:8080 for local dev.
 const API_BASE = process.env.NEXT_PUBLIC_API_BASE || "http://localhost:8080";
-// Cloudflare Turnstile public site key. Leave empty for local dev (the bot check
-// is then skipped on both ends). Set NEXT_PUBLIC_TURNSTILE_SITEKEY in .env.local.
+// Cloudflare Turnstile public site key. Leave empty for local dev: the page then
+// asks /api/verify for a session without a challenge, which that route only
+// grants in development. Set NEXT_PUBLIC_TURNSTILE_SITEKEY in .env.local.
 const TURNSTILE_SITEKEY = process.env.NEXT_PUBLIC_TURNSTILE_SITEKEY || "";
+const SESSION_KEY = "eagle_verify_session";
+
+// Input limits shared with the backend (it enforces its own caps too).
+const QUESTION_MAX = 1000;
+const QUESTION_HINT_AT = 900; // show the remaining-characters hint from here on
+const REPORT_MAX = 4000;
+const RECORDING_MAX_MS = 60_000; // voice questions auto-stop after 60 seconds
+
+// A saved session "<exp>.<sig>" that is still valid for a few seconds, or "".
+function readSavedSession(): string {
+  try {
+    const saved = localStorage.getItem(SESSION_KEY) || "";
+    if (saved) {
+      const exp = parseInt(saved.split(".")[0], 10);
+      if (exp && exp * 1000 > Date.now() + 5000) return saved;
+      localStorage.removeItem(SESSION_KEY); // expired
+    }
+  } catch { /* ignore */ }
+  return "";
+}
 
 // Random id generator kept at module scope so the impure calls (randomUUID /
 // Date.now / Math.random) are not flagged as called during render.
@@ -236,7 +257,9 @@ export default function Home() {
   const [phase, setPhase] = useState<Phase>("idle");
   const [transcript, setTranscript] = useState("");
   const [answer, setAnswer] = useState("");
-  const [messages, setMessages] = useState<{ question: string; answer: string; id: string; rating?: 1 | -1 }[]>([]);
+  // speakSig is the server's signature over the answer; /speak only voices
+  // text it signed, so it is sent back on every replay.
+  const [messages, setMessages] = useState<{ question: string; answer: string; id: string; speakSig: string; rating?: 1 | -1 }[]>([]);
   const threadEndRef = useRef<HTMLDivElement | null>(null);
   const [error, setError] = useState("");
   const [level, setLevel] = useState(0);
@@ -253,7 +276,7 @@ export default function Home() {
   const [showReport, setShowReport] = useState(false);
   const [reportText, setReportText] = useState("");
   const [reportStatus, setReportStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
-  const [session, setSession] = useState(TURNSTILE_SITEKEY ? "" : "dev-session"); // bot-check session token
+  const [session, setSession] = useState(""); // bot-check session token
   const [verifyError, setVerifyError] = useState("");
   const langRef = useRef<HTMLDivElement | null>(null);
   const turnstileRef = useRef<HTMLDivElement | null>(null);
@@ -261,31 +284,25 @@ export default function Home() {
   // Persist the verify session so we don't re-challenge on every visit. The token
   // is "<exp>.<sig>" so we can check expiry locally before reusing it.
   function saveSession(s: string) {
-    try { localStorage.setItem("eagle_verify_session", s); } catch { /* ignore */ }
+    try { localStorage.setItem(SESSION_KEY, s); } catch { /* ignore */ }
     setSession(s);
   }
+  // Called on any 401: drop the session so Turnstile runs again.
   function clearSession() {
-    try { localStorage.removeItem("eagle_verify_session"); } catch { /* ignore */ }
+    try { localStorage.removeItem(SESSION_KEY); } catch { /* ignore */ }
     setSession("");
   }
   useEffect(() => {
-    if (!TURNSTILE_SITEKEY) return;                 // dev: no gate
-    try {
-      const saved = localStorage.getItem("eagle_verify_session") || "";
-      if (saved) {
-        const exp = parseInt(saved.split(".")[0], 10);
-        if (exp && exp * 1000 > Date.now() + 5000) {
-          // Defer out of the effect body (avoids react-hooks/set-state-in-effect).
-          const id = setTimeout(() => setSession(saved), 0);
-          return () => clearTimeout(id);
-        }
-        localStorage.removeItem("eagle_verify_session");                          // expired
-      }
-    } catch { /* ignore */ }
+    const saved = readSavedSession();
+    if (!saved) return;
+    // Defer out of the effect body (avoids react-hooks/set-state-in-effect).
+    const id = setTimeout(() => setSession(saved), 0);
+    return () => clearTimeout(id);
   }, []);
   const composerRef = useRef<HTMLTextAreaElement | null>(null);
 
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
+  const recordCapRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const chunksRef = useRef<Blob[]>([]);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const audioCtxRef = useRef<AudioContext | null>(null);
@@ -303,18 +320,20 @@ export default function Home() {
   useEffect(() => {
     return () => {
       if (rafRef.current) cancelAnimationFrame(rafRef.current);
+      if (recordCapRef.current) clearTimeout(recordCapRef.current);
       if (audioCtxRef.current) audioCtxRef.current.close();
     };
   }, []);
 
   // Bot check (Cloudflare Turnstile). Exchange a Turnstile token for a session
-  // token the backend will accept on /ask, /transcribe and /speak. If no site
-  // key is configured (local dev), get a dev session immediately so nothing is
-  // blocked.
+  // token the backend will accept on /ask, /transcribe, /speak, /report and
+  // /feedback. If no site key is configured (local dev), /api/verify is asked
+  // for a session without a token, which it only grants in development.
   async function verifyToken(token: string) {
     setVerifyError("");
+    const failed = "Verification didn't go through. Please try again.";
     try {
-      // Verify via the Vercel serverless route (/api/verify) — it can reach
+      // Verify via the Vercel serverless route (/api/verify): it can reach
       // Cloudflare, unlike the HF Space. It returns a session the backend accepts.
       const r = await fetch(`/api/verify`, {
         method: "POST",
@@ -322,19 +341,18 @@ export default function Home() {
         body: JSON.stringify({ token }),
       });
       if (!r.ok) {
-        let detail = "";
-        try { const j = await r.json(); detail = j.detail || ""; } catch { detail = await r.text().catch(() => ""); }
-        console.error("verify failed", r.status, detail);
-        setVerifyError(`Verification failed (${r.status})${detail ? ": " + detail : ""}`);
+        // Details stay in the console; the visitor sees a generic message.
+        console.error("verify failed", r.status);
+        setVerifyError(failed);
         resetTurnstile();
         return;
       }
       const d = await r.json();
-      if (d.session) { saveSession(d.session); setVerifyError(""); }
-      else { setVerifyError("No session was returned. Please try again."); resetTurnstile(); }
+      if (typeof d.session === "string" && d.session) { saveSession(d.session); setVerifyError(""); }
+      else { setVerifyError(failed); resetTurnstile(); }
     } catch (e) {
       console.error("verify error", e);
-      setVerifyError(`Couldn't reach the server at ${API_BASE}. Check NEXT_PUBLIC_API_BASE and CORS, then try again.`);
+      setVerifyError(failed);
       resetTurnstile();
     }
   }
@@ -345,7 +363,26 @@ export default function Home() {
   }
 
   useEffect(() => {
-    if (session || !TURNSTILE_SITEKEY) return;
+    if (session) return;
+    if (!TURNSTILE_SITEKEY) {
+      // Local dev without a site key: fetch a dev session (skipped while a
+      // saved one is being restored).
+      if (readSavedSession()) return;
+      let cancelled = false;
+      fetch(`/api/verify`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ token: "" }),
+      })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => {
+          if (cancelled) return;
+          if (d && typeof d.session === "string" && d.session) saveSession(d.session);
+          else console.error("dev session unavailable: set TURNSTILE_SECRET/SITEKEY or run in development");
+        })
+        .catch((e) => console.error("dev session error", e));
+      return () => { cancelled = true; };
+    }
     const SCRIPT_ID = "cf-turnstile-script";
     function render() {
       const w = (window as unknown as { turnstile?: { render: (el: HTMLElement, opts: object) => void } }).turnstile;
@@ -430,6 +467,7 @@ export default function Home() {
       chunksRef.current = [];
       recorder.ondataavailable = (e) => { if (e.data.size > 0) chunksRef.current.push(e.data); };
       recorder.onstop = () => {
+        if (recordCapRef.current) { clearTimeout(recordCapRef.current); recordCapRef.current = null; }
         stream.getTracks().forEach((tr) => tr.stop());
         if (rafRef.current) cancelAnimationFrame(rafRef.current);
         setLevel(0);
@@ -452,6 +490,17 @@ export default function Home() {
         return;
       }
       setPhase("recording");
+      // Cap the recording length (bounds the /transcribe upload). The timer
+      // checks the ref and recorder.state, not the `phase` captured by this
+      // closure, which would still read "arming" here.
+      if (recordCapRef.current) clearTimeout(recordCapRef.current);
+      recordCapRef.current = setTimeout(() => {
+        recordCapRef.current = null;
+        if (mediaRecorderRef.current === recorder && recorder.state === "recording") {
+          recorder.stop();
+          setPhase("transcribing");
+        }
+      }, RECORDING_MAX_MS);
     } catch {
       setError(t.micError);
       setPhase("idle");
@@ -478,7 +527,7 @@ export default function Home() {
       const tRes = await fetch(`${API_BASE}/transcribe`, { method: "POST", body: form, headers: { "X-Session": session } });
       if (tRes.status === 401) { clearSession(); throw new Error("expired"); }
       if (tRes.status === 429) { setError(t.slowDown); setPhase("idle"); return; }
-      if (!tRes.ok) throw new Error("transcribe");
+      if (!tRes.ok) throw new Error("transcribe"); // includes 413 (too large)
       const tdata = await tRes.json();
       const question = (tdata.text || "").trim();
       setTranscript(question);
@@ -501,19 +550,30 @@ export default function Home() {
       setPhase("thinking");
       const messageId = newId();
       const dev = getDeviceInfo();
+      // Only the question/answer text of the last 6 turns is sent as context,
+      // cut to the backend's own caps so long multibyte answers cannot push the
+      // request past its 128 KB body limit.
+      const history = messages.slice(-6).map((m) => ({ question: m.question.slice(0, 2000), answer: m.answer.slice(0, 4000) }));
       const aRes = await fetch(`${API_BASE}/ask`, {
         method: "POST",
         headers: { "Content-Type": "application/json", "X-Session": session },
-        body: JSON.stringify({ question, history: messages.slice(-6), client_id: getClientId(), message_id: messageId, platform: dev.platform, browser: dev.browser, mode: speak ? "voice" : "text" }),
+        body: JSON.stringify({ question, history, client_id: getClientId(), message_id: messageId, platform: dev.platform, browser: dev.browser, mode: speak ? "voice" : "text" }),
       });
-      if (aRes.status === 401) { clearSession(); throw new Error("expired"); }
+      if (aRes.status === 401) {
+        // Session expired: put the question (typed or transcribed) back in the
+        // composer so it can be resent after Turnstile runs again.
+        setTextInput((prev) => prev || question.slice(0, QUESTION_MAX));
+        clearSession();
+        throw new Error("expired");
+      }
       if (aRes.status === 429) { setError(t.slowDown); setPhase("idle"); return; }
-      if (!aRes.ok) throw new Error("ask");
+      if (!aRes.ok) throw new Error("ask"); // includes 413 (too large)
       const aData = await aRes.json();
-      const replyText = aData.answer || "";
+      const replyText = typeof aData.answer === "string" ? aData.answer : "";
+      const speakSig = typeof aData.speak_sig === "string" ? aData.speak_sig : "";
       // Commit the completed turn to the visible thread and clear the pending
       // question bubble.
-      setMessages((prev) => [...prev, { question, answer: replyText, id: messageId }]);
+      setMessages((prev) => [...prev, { question, answer: replyText, id: messageId, speakSig }]);
       setTranscript("");
       setAnswer(replyText); // latest answer (drives the New-chat bar visibility)
       if (autoDetect && aData.language) {
@@ -526,7 +586,7 @@ export default function Home() {
         setPhase("idle");
         return;
       }
-      await playText(replyText, messages.length); // index of the just-added turn
+      await playText(replyText, speakSig, messages.length); // index of the just-added turn
     } catch {
       setError(t.backendError);
       setPhase("idle");
@@ -537,13 +597,19 @@ export default function Home() {
   // AND by every per-message replay button. It always re-fetches /speak for the
   // exact text passed in, so each replay plays ITS OWN message — the old design
   // shared one <audio> element and replayed whatever clip was last loaded.
-  async function playText(text: string, idx: number) {
+  // `sig` is the speak_sig /ask returned for this exact text; without a valid
+  // one the backend answers 403 and the voiceUnavailable message is shown.
+  async function playText(text: string, sig: string, idx: number) {
     if (!text) return;
     try {
       setPlayingIdx(idx);
       setIsPaused(false);
       setPhase("speaking");
-      const sRes = await fetch(`${API_BASE}/speak?text=${encodeURIComponent(text)}`, { method: "POST", headers: { "X-Session": session } });
+      const sRes = await fetch(`${API_BASE}/speak`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "X-Session": session },
+        body: JSON.stringify({ text, sig }),
+      });
       if (sRes.status === 401) clearSession();
       if (sRes.status === 429) { setError(t.slowDown); setPhase("idle"); setPlayingIdx(null); return; }
       const ttsType = sRes.headers.get("content-type") || "";
@@ -617,16 +683,22 @@ export default function Home() {
   }
 
   async function submitReport() {
-    const description = reportText.trim();
+    const description = reportText.trim().slice(0, REPORT_MAX);
     if (!description || reportStatus === "sending") return;
     setReportStatus("sending");
     const dev = getDeviceInfo();
     try {
       const r = await fetch(`${API_BASE}/report`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", "X-Session": session },
         body: JSON.stringify({ description, client_id: getClientId(), mode, platform: dev.platform, browser: dev.browser }),
       });
+      if (r.status === 401) {
+        // Session expired: re-run the bot check; the text stays so they can resend.
+        clearSession();
+        setReportStatus("error");
+        return;
+      }
       const d = await r.json().catch(() => ({}));
       setReportStatus(r.ok && d.ok !== false ? "sent" : "error");
     } catch {
@@ -647,11 +719,12 @@ export default function Home() {
       )
     );
     try {
-      await fetch(`${API_BASE}/feedback`, {
+      const r = await fetch(`${API_BASE}/feedback`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", "X-Session": session },
         body: JSON.stringify({ message_id: m.id, rating: next, client_id: getClientId() }),
       });
+      if (r.status === 401) clearSession();
     } catch {
       /* best-effort; the choice still shows selected */
     }
@@ -838,6 +911,7 @@ export default function Home() {
               }}
               placeholder={t.typePlaceholder}
               rows={1}
+              maxLength={QUESTION_MAX}
               disabled={busy}
               dir={rtl ? "rtl" : "ltr"}
             />
@@ -852,6 +926,14 @@ export default function Home() {
               </svg>
             </button>
           </div>
+          {textInput.length >= QUESTION_HINT_AT && (
+            <p
+              className={`composer-count${textInput.length >= QUESTION_MAX ? " composer-count--max" : ""}`}
+              aria-live="polite"
+            >
+              {textInput.length} / {QUESTION_MAX}
+            </p>
+          )}
         </section>
       )}
 
@@ -882,7 +964,7 @@ export default function Home() {
                 {t.eagle}
                 <button
                   className="replay"
-                  onClick={() => playText(m.answer, i)}
+                  onClick={() => playText(m.answer, m.speakSig, i)}
                   disabled={busy || phase === "arming" || phase === "recording"}
                 >▸ {t.replay}</button>
                 {playingIdx === i && phase === "speaking" && (
@@ -983,6 +1065,7 @@ export default function Home() {
                   onChange={(e) => setReportText(e.target.value)}
                   placeholder={rt.placeholder}
                   rows={5}
+                  maxLength={REPORT_MAX}
                   autoFocus
                 />
                 {reportStatus === "error" && (

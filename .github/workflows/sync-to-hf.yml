@@ -11,11 +11,17 @@ on:
       - ".github/workflows/sync-to-hf.yml"
   workflow_dispatch:
 
+# Uploads use HF_TOKEN; the GitHub token only needs to read the repo.
+permissions:
+  contents: read
+
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -33,7 +39,7 @@ jobs:
               repo_id="TestFGCU/ask-the-eagle-backend",
               repo_type="space",
               commit_message=f"sync backend from GitHub {os.environ.get('GITHUB_SHA', '')[:7]}",
-              ignore_patterns=[".env*", "__pycache__/**", "*.pyc", "ingest_state*.json", ".gitignore"],
+              ignore_patterns=[".env*", "__pycache__/**", "*.pyc", "ingest_state*.json", ".gitignore", "*.exe"],
           )
           print("uploaded backend/ to the Space")
           EOF

@@ -11,3 +11,7 @@ __pycache__/
 .DS_Store
 *.log
 node_modules/
+
+# Local binaries (e.g. cloudflared.exe) must not reach the image. The build
+# context is backend/, so match by name, not by a backend/ path.
+*.exe

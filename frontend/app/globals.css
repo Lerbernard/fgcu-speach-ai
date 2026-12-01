@@ -256,7 +256,7 @@ a {
 .page .bubble { border-radius: 18px; padding: 16px 18px; line-height: 1.6; font-size: 15.5px; animation: pop 0.4s cubic-bezier(0.2,0.8,0.2,1) both; backdrop-filter: blur(6px); }
 @keyframes pop { 0% { opacity: 0; transform: translateY(10px) scale(0.98); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
 .page .bubble .who { display: flex; align-items: center; gap: 10px; text-transform: uppercase; letter-spacing: 0.13em; font-size: 10.5px; font-weight: 700; margin-bottom: 7px; opacity: 0.85; }
-.page .bubble p { margin: 0; white-space: pre-wrap; }
+.page .bubble p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word; }
 .page .bubble--you { align-self: flex-end; max-width: 88%; background: rgba(30,111,212,0.16); border: 1px solid rgba(30,111,212,0.42); color: #dce9ff; }
 .page .bubble--eagle { align-self: flex-start; max-width: 96%; background: rgba(13,143,91,0.14); border: 1px solid rgba(13,143,91,0.42); color: #e6f4ec; }
 .page .bubble--error { background: rgba(196,92,60,0.16); border: 1px solid rgba(196,92,60,0.45); color: #f3d4c8; }
@@ -361,6 +361,12 @@ a {
   padding: 8px 0;
 }
 .page .textbox textarea::placeholder { color: #6f8794; }
+.page .textbox textarea { overflow-wrap: anywhere; }
+/* Remaining-characters hint, shown only near the composer's length limit. */
+.page .composer-count { margin: 6px 18px 0; font-size: 12px; text-align: end; color: #8fa69d; font-variant-numeric: tabular-nums; }
+.page .composer-count--max { color: #e5534b; }
+:root[data-theme="light"] .page .composer-count { color: var(--text-dim); }
+:root[data-theme="light"] .page .composer-count--max { color: #c0392b; }
 .page .send-btn {
   flex-shrink: 0;
   width: 44px;
@@ -1053,7 +1059,7 @@ html, body { background: var(--bg); }
 .verify-overlay {
   position: fixed;
   inset: 0;
-  z-index: 1000;
+  z-index: 1001; /* above the report modal, so a 401 there can re-verify */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1171,6 +1177,7 @@ html, body { background: var(--bg); }
   color: var(--text);
   outline: none;
   transition: border-color 0.2s ease;
+  overflow-wrap: anywhere;
 }
 .report-textarea:focus { border-color: var(--accent); }
 .report-textarea::placeholder { color: var(--text-dim); }
