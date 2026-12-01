@@ -2,5 +2,5 @@
 # no browser needed, so it runs in a few minutes on a GitHub Actions runner.
 requests>=2.32
 beautifulsoup4>=4.12
-markdownify>=0.13
+markdownify>=1.2.4
 pyyaml>=6.0
