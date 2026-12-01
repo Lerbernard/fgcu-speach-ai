@@ -205,20 +205,112 @@ pinecone_index = pc.Index(os.getenv("PINECONE_INDEX_NAME"))
 vector_store = PineconeVectorStore(pinecone_index=pinecone_index)
 index = VectorStoreIndex.from_vector_store(vector_store)
 
+# Every COHERE_API_KEY* (COHERE_API_KEY, COHERE_API_KEY2, ...) is used in
+# turn. Trial keys allow 10 reranks a minute and 1,000 a month, so a key that
+# hits a limit rests and the next one takes over. Reranking only reorders what
+# the vector search found, so when every key is resting (or Cohere is down)
+# the answer still goes out, built from the vector-search order. Cohere errors
+# are handled here and never reach _with_key_rotation, so they can't make the
+# app switch Groq keys.
+def _env_keys(prefix):
+    """Every PREFIX, PREFIX2, PREFIX3, ... in the environment, in numeric
+    order (a plain sort would put PREFIX10 before PREFIX2)."""
+    found = []
+    for k, v in os.environ.items():
+        m = re.fullmatch(re.escape(prefix) + r"(\d*)", k)
+        if m and v.strip():
+            found.append((int(m.group(1) or 1), v.strip()))
+    return [v for _, v in sorted(found)]
+
+_COHERE_KEYS = _env_keys("COHERE_API_KEY")
+_cohere_idx = 0
+_cohere_cool_until = [0.0] * len(_COHERE_KEYS)
+_cohere_clients = {}            # (key index, top_n) -> CohereRerank
+_cohere_lock = threading.Lock()
+_COHERE_REJECTED_COOL_SECS = 6 * 60 * 60   # a 401/403 key: check it again in 6 h
+_COHERE_MONTHLY_COOL_SECS = 24 * 60 * 60   # monthly cap: check it again tomorrow
+_COHERE_MINUTE_COOL_SECS = 60
+
+def _is_cohere_key_error(e) -> bool:
+    code = getattr(e, "status_code", None)
+    return code in (401, 402, 403, 429) or type(e).__name__ in (
+        "TooManyRequestsError", "UnauthorizedError", "ForbiddenError", "InvalidTokenError")
+
+def _cohere_cool_secs(e) -> float:
+    if getattr(e, "status_code", None) == 429 or type(e).__name__ == "TooManyRequestsError":
+        # Only the body says which limit it was; str(e) also holds the
+        # response headers, which can name the monthly limit on any 429.
+        if "month" in str(getattr(e, "body", "") or "").lower():
+            return _COHERE_MONTHLY_COOL_SECS
+        try:
+            return min(max(float((getattr(e, "headers", None) or {}).get("retry-after")), 1.0),
+                       _COHERE_MONTHLY_COOL_SECS)
+        except (TypeError, ValueError):
+            return _COHERE_MINUTE_COOL_SECS
+    return _COHERE_REJECTED_COOL_SECS
+
+def _next_cohere_key(current):
+    """Index of the next key after `current` that isn't resting, or None."""
+    now = time.time()
+    n = len(_cohere_cool_until)
+    for step in range(1, n):
+        i = (current + step) % n
+        if _cohere_cool_until[i] <= now:
+            return i
+    return None
+
 try:
     from llama_index.postprocessor.cohere_rerank import CohereRerank
-    _reranker = (
-        CohereRerank(api_key=os.getenv("COHERE_API_KEY"), top_n=8,
-                     model="rerank-multilingual-v3.0")
-        if os.getenv("COHERE_API_KEY") else None
-    )
-    _reranker_calendar = (
-        CohereRerank(api_key=os.getenv("COHERE_API_KEY"), top_n=4,
-                     model="rerank-multilingual-v3.0")
-        if os.getenv("COHERE_API_KEY") else None
-    )
+    from llama_index.core.postprocessor.types import BaseNodePostprocessor as _BasePost
+
+    class _RotatingCohereRerank(_BasePost):
+        top_n: int = 8
+
+        def _rerank_client(self, i):
+            with _cohere_lock:
+                c = _cohere_clients.get((i, self.top_n))
+                if c is None:
+                    # Few SDK retries: a down service should fall back quickly,
+                    # not hold the student's answer through a long backoff.
+                    c = CohereRerank(api_key=_COHERE_KEYS[i], top_n=self.top_n,
+                                     model="rerank-multilingual-v3.0", max_retries=2)
+                    _cohere_clients[(i, self.top_n)] = c
+                return c
+
+        def _postprocess_nodes(self, nodes, query_bundle=None):
+            global _cohere_idx
+            for _ in range(len(_COHERE_KEYS)):
+                with _cohere_lock:
+                    i = _cohere_idx
+                    if _cohere_cool_until[i] > time.time():
+                        i = _next_cohere_key(i)
+                        if i is None:
+                            break
+                        _cohere_idx = i
+                try:
+                    return self._rerank_client(i).postprocess_nodes(nodes, query_bundle)
+                except Exception as e:
+                    if not _is_cohere_key_error(e):
+                        print(f"[rerank] Cohere failed ({type(e).__name__}); using vector order", flush=True)
+                        return nodes[: self.top_n]
+                    with _cohere_lock:
+                        # rest the key this call used; another thread may already
+                        # have moved _cohere_idx on, and that key stays as it is
+                        _cohere_cool_until[i] = max(_cohere_cool_until[i], time.time() + _cohere_cool_secs(e))
+                        if _cohere_idx == i:
+                            nxt = _next_cohere_key(i)
+                            if nxt is None:
+                                break
+                            _cohere_idx = nxt
+                    print(f"  !! switched COHERE key after key #{i + 1} failed ({type(e).__name__})", flush=True)
+            print("[rerank] every Cohere key is resting; using vector order", flush=True)
+            return nodes[: self.top_n]
+
+    _reranker = _RotatingCohereRerank(top_n=8) if _COHERE_KEYS else None
+    _reranker_calendar = _RotatingCohereRerank(top_n=4) if _COHERE_KEYS else None
     if _reranker:
-        print("[startup] Cohere reranker enabled (rerank-multilingual-v3.0, top_n=8; calendar=4).")
+        print(f"[startup] Cohere reranker enabled (rerank-multilingual-v3.0, top_n=8; calendar=4; "
+              f"{len(_COHERE_KEYS)} key(s)).")
     else:
         print("[startup] COHERE_API_KEY not set - running without reranker.")
 except Exception as _e:
