@@ -22,7 +22,7 @@ llama-index-postprocessor-cohere-rerank>=0.6.0   # Cohere cross-encoder reranker
 cohere>=5.11.0                                    # rerank API client (needs COHERE_API_KEY in .env)
 
 # --- voice + language ---
-edge-tts==7.2.8              # free TTS fallback when ElevenLabs quota runs out
+edge-tts==7.4.2              # free TTS fallback when ElevenLabs quota runs out (7.2.8 gets HTTP 403)
 langdetect==1.0.9            # question-language detection (UI + answer pinning)
 
 # --- ingestion only (not needed by the live API; uncomment if you run ingest.py

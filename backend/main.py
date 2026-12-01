@@ -477,8 +477,13 @@ def make_engine(doc_types, program, term, course_code=None, professor=None,
         filter_list.append(MetadataFilter(key="program", value=program,
                                           operator=FilterOperator.EQ))
     if term:
-        filter_list.append(MetadataFilter(key="term", value=term,
-                                          operator=FilterOperator.EQ))
+        # A term only constrains documents that have one. Faculty bios, events
+        # and advising pages are stored with term "", and an EQ filter dropped
+        # them all, so a follow-up such as "where's his office?" after a
+        # fall 2026 course question retrieved nothing. Schedules and calendar
+        # files of OTHER terms are still excluded.
+        filter_list.append(MetadataFilter(key="term", value=[term, ""],
+                                          operator=FilterOperator.IN))
     if course_code:
         filter_list.append(MetadataFilter(key="course_code", value=course_code,
                                           operator=FilterOperator.EQ))
@@ -738,7 +743,11 @@ def _strip_code(answer: str, lang: str = "English") -> str:
 import difflib
 
 def _sentences(text: str):
-    parts = re.split(r"(?<=[.!?。！？])\s*", (text or "").strip())
+    # Latin punctuation ends a sentence only when whitespace follows, so the
+    # periods inside "jdoe@fgcu.edu", "3.5" or "U.A." are not split (rejoining
+    # the pieces with a space used to turn them into "fgcu. edu" and "3. 5").
+    # CJK full stops are not followed by spaces, so they split on their own.
+    parts = re.split(r"(?<=[.!?])\s+|(?<=[。！？])", (text or "").strip())
     return [p.strip() for p in parts if p.strip()]
 
 def _dedup_followup(answer: str, history) -> str:

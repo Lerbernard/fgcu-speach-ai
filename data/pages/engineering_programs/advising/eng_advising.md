@@ -7,7 +7,7 @@ At the U.A. Whitaker College of Engineering Advising Office, your success is our
 
 30-Minute Appointment, scheduled in advance, in-person or virtual. For: Academic Planning, Change Major/Minor, Transfer Advising.
 
-Drop-In Advising (Monday–Friday), first come first served, in-person or virtual. For: Course Scheduling Issues, Registration Errors, Account Holds. Drop-In Advising will return August 12, 2026.
+Drop-In Advising (Monday–Friday), first come first served, in-person or virtual. For: Course Scheduling Issues, Registration Errors, Account Holds.
 
 Email Advising for quick questions and common advising issues for students and non-students (General Questions, Permit Requests). Responses typically within 48 hours, excluding weekends and holidays. Email: WCEAdvising@fgcu.edu.
 
