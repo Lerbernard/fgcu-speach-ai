@@ -30,7 +30,12 @@ jobs:
   ingest:
     runs-on: ubuntu-latest
     steps:
+      # Check out the newest main, not the commit that triggered the run: a run
+      # queued behind another ingest would otherwise start from an
+      # ingest_state.json without that run's record and re-ingest its files.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -60,7 +65,10 @@ jobs:
           git commit -m "chore: record incremental ingest state [skip ci]"
           # main may have moved while the ingest ran; rebase onto it and retry
           for i in 1 2 3; do
-            git pull --rebase origin main && git push && exit 0
+            # On a conflict in ingest_state.json keep this run's copy: it was
+            # written after ingesting the newer data.
+            git pull --rebase -X theirs origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
             sleep 5
           done
           exit 1
