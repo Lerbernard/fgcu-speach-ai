@@ -12,11 +12,9 @@ Apply to FGCU
 
 Financial Aid
 
-### What's New in the Nest?
+### Congratulations Class of 2026
 
-FGCU360.com is your best source for university news, must-see videos and share-worthy stories — all the things that make you go "Wings Up." Quick reads, cool vids and new content weekly. Connect to the Nest anytime, anywhere, online.
-
-EXPLORE FGCU360
+We're excited to celebrate our graduates! See all the details for fall commencement, including streaming of the three ceremonies Dec. 5 - 6 at Alico Arena.
 
 ### FGCU by the Numbers
 

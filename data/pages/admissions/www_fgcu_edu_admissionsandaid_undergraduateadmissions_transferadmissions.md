@@ -225,7 +225,7 @@ Important Dates
 
 | Fall | Spring | Summer |
 
-| 4/1 – Application Deadline to be Considered for Scholarships  4/1 – Out-of-State Waiver Application Deadline  6/1 – Preferred Application Deadline  7/7 - Deposit Deadline | 10/1 - Application Deadline to be Considered for Scholarships  10/1 - Out-of-State Waiver Application Deadline             \*Extended to Nov 1 for Spring 2026  11/1 – Preferred Application Deadline  12/15 - Deposit Deadline | \*4/1 – Preferred Application Deadline  5/1 - Deposit Deadline |
+| 4/1 – Application Deadline to be Considered for Scholarships  4/1 – Out-of-State Waiver Application Deadline  6/1 – Preferred Application Deadline  7/7 - Deposit Deadline | 10/1 - Application Deadline to be Considered for Scholarships  10/1 - Out-of-State Waiver Application Deadline             \*Extended to Nov 1 for Spring 2026  11/1 – Preferred Application Deadline  12/1 - Deposit Deadline | \*4/1 – Preferred Application Deadline  5/1 - Deposit Deadline |
 
 Admissions Forms
 
