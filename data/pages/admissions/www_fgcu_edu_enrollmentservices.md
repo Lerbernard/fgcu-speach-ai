@@ -90,10 +90,6 @@ SEE MORE DATES
 
 Important Upcoming Dates
 
-30
-
-Finals Begin - Fall 2026 (Full Term)
-
 01
 
 Grades Due from Faculty by Noon - Fall 2026 (Session B)
@@ -109,6 +105,10 @@ Degree Conferral - Fall 2026 (Session II)
 04
 
 Degree Conferral - Fall 2026 (Session I)
+
+04
+
+Finals End - Fall 2026 (Full Term)
 
 ## Our Location
 

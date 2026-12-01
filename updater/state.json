@@ -292,8 +292,8 @@
   "list_count": 66
  },
  "last_run": {
-  "at": "2026-11-30T23:03:41+00:00",
-  "changed_files": 42,
+  "at": "2026-12-01T05:18:12+00:00",
+  "changed_files": 4,
   "errors": 0
  },
  "pages": {
@@ -302,7 +302,7 @@
    "final_url": "https://www.fgcu.edu/",
    "hash": "912cef1392f429c1c42f658fa0849e86ab8a9f2f8d4f54cc7b600faf65716b97",
    "last_changed": "2026-11-30T23:03:42+00:00",
-   "last_checked": "2026-11-30T23:03:42+00:00",
+   "last_checked": "2026-12-01T05:18:12+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/"
@@ -312,7 +312,7 @@
    "final_url": "https://www.fgcu.edu/about/",
    "hash": "2110da3f2b8a886fdd280cb0bac9e9d1816928d2aa573ec95bd7a8cdfcd4ae0c",
    "last_changed": "2026-10-22T18:22:39+00:00",
-   "last_checked": "2026-11-30T23:03:43+00:00",
+   "last_checked": "2026-12-01T05:18:13+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/about/"
@@ -322,7 +322,7 @@
    "final_url": "https://www.fgcu.edu/advancement/",
    "hash": "172c6bab891f665124fcc85988b12328be6a3ab81ed63e289029d6122d72f4fa",
    "last_changed": "2026-10-22T22:16:06+00:00",
-   "last_checked": "2026-11-30T23:03:45+00:00",
+   "last_checked": "2026-12-01T05:18:15+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/advancement/"
@@ -332,7 +332,7 @@
    "final_url": "https://www.fgcu.edu/community/",
    "hash": "5c1c4f8dd35fa7d31d48531c07c645f6a6d8492fe78463eb88a06e97e214cca8",
    "last_changed": "2026-10-22T18:31:27+00:00",
-   "last_checked": "2026-11-30T23:03:46+00:00",
+   "last_checked": "2026-12-01T05:18:15+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/community/"
@@ -342,7 +342,7 @@
    "final_url": "https://www.fgcu.edu/communityengagement/",
    "hash": "956869ef023de1a40a900ab47fa88217cc141b347695345564e8af9e5eadded2",
    "last_changed": "2026-10-22T18:22:44+00:00",
-   "last_checked": "2026-11-30T23:03:47+00:00",
+   "last_checked": "2026-12-01T05:18:16+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/communityengagement/"
@@ -352,7 +352,7 @@
    "final_url": "https://www.fgcu.edu/worldaffairslectures/",
    "hash": "e3d72e82438131667eac20bd877000d8045fe0cddfc4f27ba47333701bd156cd",
    "last_changed": "2026-10-22T22:16:10+00:00",
-   "last_checked": "2026-11-30T23:03:48+00:00",
+   "last_checked": "2026-12-01T05:18:17+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/worldaffairslectures/"
@@ -362,7 +362,7 @@
    "final_url": "https://www.fgcu.edu/academics/",
    "hash": "e2bb49c5dbecc3e2caa0287f7d624923745e600405e3c2b98bc82983f7dc9f80",
    "last_changed": "2026-10-22T18:22:46+00:00",
-   "last_checked": "2026-11-30T23:03:49+00:00",
+   "last_checked": "2026-12-01T05:18:21+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/academics/"
@@ -370,7 +370,9 @@
   "pages/academics/www_fgcu_edu_academics_advising.md": {
    "etag": null,
    "final_url": "https://www.fgcu.edu/academics/advising/",
-   "last_checked": "2026-11-30T23:03:50+00:00",
+   "hash": "2e2bb6884983e3868528fbb92d4304d8607b8054618b51dd72c336f7a114cd01",
+   "last_changed": "2026-12-01T05:18:21+00:00",
+   "last_checked": "2026-12-01T05:18:21+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/academics/advising/"
@@ -380,7 +382,7 @@
    "final_url": "https://www.fgcu.edu/academics/caa/",
    "hash": "b82c4bdb4256fdf501f7c9b69aec915548257f531fe902535470ab9c174f037f",
    "last_changed": "2026-11-30T23:03:51+00:00",
-   "last_checked": "2026-11-30T23:03:51+00:00",
+   "last_checked": "2026-12-01T05:18:22+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/academics/caa/"
@@ -390,7 +392,7 @@
    "final_url": "https://www.fgcu.edu/academics/colleges/",
    "hash": "19b5ef97623d2fdafdb74a2a1752091a0e5c1611a9f993cfd72969ae74ccf9c8",
    "last_changed": "2026-10-22T18:22:52+00:00",
-   "last_checked": "2026-11-30T23:03:52+00:00",
+   "last_checked": "2026-12-01T05:18:25+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/academics/colleges/"
@@ -400,7 +402,7 @@
    "final_url": "https://www.fgcu.edu/academics/global-engagement-office/",
    "hash": "b88269517955a2237f1df2066e75584993caee1cd5f369d9809884f86e56adf7",
    "last_changed": "2026-11-30T23:03:53+00:00",
-   "last_checked": "2026-11-30T23:03:53+00:00",
+   "last_checked": "2026-12-01T05:18:25+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/academics/global-engagement-office/"
@@ -410,7 +412,7 @@
    "final_url": "https://www.fgcu.edu/academics/innovate/",
    "hash": "6ece3c66fa6caf7b3af9dbd26deb8a375e5718ece5110c9a6ef277eca6602b07",
    "last_changed": "2026-10-22T18:22:53+00:00",
-   "last_checked": "2026-11-30T23:03:54+00:00",
+   "last_checked": "2026-12-01T05:18:26+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/academics/innovate/"
@@ -420,7 +422,7 @@
    "final_url": "https://www.fgcu.edu/academics/internships/",
    "hash": "472a2dbfa8547bfb64be71d7d9abaa7012cd0e5095fcade4d923230da341807a",
    "last_changed": "2026-11-30T23:03:55+00:00",
-   "last_checked": "2026-11-30T23:03:55+00:00",
+   "last_checked": "2026-12-01T05:18:27+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/academics/internships/"
@@ -430,7 +432,7 @@
    "final_url": "https://www.fgcu.edu/academics/research/",
    "hash": "ea56b8653b5f01e08a8b459e13ec4bd6398bbf225612264320aa5b65ac8652fe",
    "last_changed": "2026-10-22T22:16:21+00:00",
-   "last_checked": "2026-11-30T23:03:57+00:00",
+   "last_checked": "2026-12-01T05:18:28+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/academics/research/"
@@ -440,7 +442,7 @@
    "final_url": "https://www.fgcu.edu/graduatestudies/",
    "hash": "1fa044d1481d0ee576204695f4312356e46a3c31a043b5a2781e674a2e0152ea",
    "last_changed": "2026-10-22T22:16:23+00:00",
-   "last_checked": "2026-11-30T23:03:57+00:00",
+   "last_checked": "2026-12-01T05:18:29+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/graduatestudies/"
@@ -450,7 +452,7 @@
    "final_url": "https://www.fgcu.edu/sisr/",
    "hash": "c3b2b5ea8d1c37e44a92392e14f963941d7e8746b57c51c1bfb34914c54a9d3f",
    "last_changed": "2026-10-22T18:22:57+00:00",
-   "last_checked": "2026-11-30T23:03:58+00:00",
+   "last_checked": "2026-12-01T05:18:30+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/sisr/"
@@ -460,7 +462,7 @@
    "final_url": "https://www.fgcu.edu/admissionsandaid/",
    "hash": "1b41465847639b2f70d09a4b7a766adfb0c1a896e7e728be6031fd07e9e7f515",
    "last_changed": "2026-10-22T18:22:58+00:00",
-   "last_checked": "2026-11-30T23:04:00+00:00",
+   "last_checked": "2026-12-01T05:18:31+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/admissionsandaid/"
@@ -468,9 +470,9 @@
   "pages/admissions/www_fgcu_edu_admissionsandaid_graduateadmissions.md": {
    "etag": null,
    "final_url": "https://www.fgcu.edu/admissionsandaid/graduateadmissions/",
-   "hash": "bf1c7e231158365fd78f63f1016c9573e3a7c9f36403d2103991ffcd3979df9b",
-   "last_changed": "2026-10-22T17:24:05+00:00",
-   "last_checked": "2026-11-30T23:04:00+00:00",
+   "hash": "e124ad7c2499b3ddfa3cea4292c44a1628084c524e81daa6ce28c5ca9257bce5",
+   "last_changed": "2026-12-01T05:18:32+00:00",
+   "last_checked": "2026-12-01T05:18:32+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/admissionsandaid/graduateadmissions/"
@@ -480,7 +482,7 @@
    "final_url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/",
    "hash": "58683739808c425266b200a98879446c28995d3e286fb11353fb047d4fc40c66",
    "last_changed": "2026-10-22T22:16:26+00:00",
-   "last_checked": "2026-11-30T23:04:01+00:00",
+   "last_checked": "2026-12-01T05:18:33+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/"
@@ -490,7 +492,7 @@
    "final_url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/admittedstudents",
    "hash": "89e6f3fadcc9f8d0dc6c9033a4e1698f9148d44e330c80d713a8f689afc888f2",
    "last_changed": "2026-10-22T22:16:27+00:00",
-   "last_checked": "2026-11-30T23:04:02+00:00",
+   "last_checked": "2026-12-01T05:18:34+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/admittedstudents/"
@@ -500,7 +502,7 @@
    "final_url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/highschoolcounselors",
    "hash": "d69411e9cde1e1d8146573c26e21a3188f49a1a75878174ff5089cf0f2736371",
    "last_changed": "2026-10-22T18:23:02+00:00",
-   "last_checked": "2026-11-30T23:04:03+00:00",
+   "last_checked": "2026-12-01T05:18:35+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/highschoolcounselors/"
@@ -510,7 +512,7 @@
    "final_url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/internationalstudents/",
    "hash": "f03f7df66403dce60baef0d2d9cd2a1b235d0169a5c8b258299b189a1b074e51",
    "last_changed": "2026-10-22T18:23:03+00:00",
-   "last_checked": "2026-11-30T23:04:04+00:00",
+   "last_checked": "2026-12-01T05:18:36+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/internationalstudents/"
@@ -520,7 +522,7 @@
    "final_url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/nondegreeadmissions",
    "hash": "acd018dc9321a6b23c1f43e32fa29efc7bfe3c1e888eed54751ac5e8e1d0e15d",
    "last_changed": "2026-10-22T22:16:31+00:00",
-   "last_checked": "2026-11-30T23:04:05+00:00",
+   "last_checked": "2026-12-01T05:18:37+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/nondegreeadmissions/"
@@ -530,7 +532,7 @@
    "final_url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/transferadmissions",
    "hash": "da97ec887d8d3bb91395994f0c09c0dce96115025271fcb82b21a812eedfffc5",
    "last_changed": "2026-11-30T23:04:06+00:00",
-   "last_checked": "2026-11-30T23:04:06+00:00",
+   "last_checked": "2026-12-01T05:18:43+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/transferadmissions/"
@@ -538,9 +540,9 @@
   "pages/admissions/www_fgcu_edu_enrollmentservices.md": {
    "etag": null,
    "final_url": "https://www.fgcu.edu/enrollmentservices/",
-   "hash": "03669a0db0416408a367d18a146f059d37a36429ad57c9c2364d60c135cd45bc",
-   "last_changed": "2026-11-30T23:04:07+00:00",
-   "last_checked": "2026-11-30T23:04:07+00:00",
+   "hash": "4116904a1edfe3a1f9e232883eb071429376c5914fb25e4f6b2b7498d0bc8cba",
+   "last_changed": "2026-12-01T05:18:43+00:00",
+   "last_checked": "2026-12-01T05:18:43+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/enrollmentservices/"
@@ -550,7 +552,7 @@
    "final_url": "https://www.fgcu.edu/eng/computing-software-engineering/",
    "hash": "d228df324accea3e0bcba740e8528e9eb991456dedc51ce033aadeb5b408a3aa",
    "last_changed": "2026-10-22T18:23:08+00:00",
-   "last_checked": "2026-11-30T23:04:09+00:00",
+   "last_checked": "2026-12-01T05:18:45+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/computing-software-engineering/"
@@ -560,7 +562,7 @@
    "final_url": "https://www.fgcu.edu/eng/computing-software-engineering/computerscience-bs",
    "hash": "ee77b4c0364a6f27598f6b5170039bbbadcce9a2dce3bee42bd3cff827ab5953",
    "last_changed": "2026-10-22T22:16:35+00:00",
-   "last_checked": "2026-11-30T23:04:10+00:00",
+   "last_checked": "2026-12-01T05:18:46+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/computing-software-engineering/computerscience-bs/"
@@ -568,7 +570,9 @@
   "pages/engineering_departments/computing_software_engineering/eng_computing-software-engineering_computerscience-minor.md": {
    "etag": null,
    "final_url": "https://www.fgcu.edu/eng/computing-software-engineering/computerscience-minor",
-   "last_checked": "2026-11-30T23:04:10+00:00",
+   "hash": "0bb76c8cb02da39bfe9f7ad449090e555b7ff6cc8e0fe663c3be4a0ea23ba89f",
+   "last_changed": "2026-12-01T05:18:47+00:00",
+   "last_checked": "2026-12-01T05:18:47+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/computing-software-engineering/computerscience-minor/"
@@ -578,7 +582,7 @@
    "final_url": "https://www.fgcu.edu/eng/computing-software-engineering/eaglecybernest/",
    "hash": "248b294a7bd7c91ce33dc1f76aa924c945fff544eea819119e4a03138b343c63",
    "last_changed": "2026-10-22T22:16:37+00:00",
-   "last_checked": "2026-11-30T23:04:12+00:00",
+   "last_checked": "2026-12-01T05:18:48+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/computing-software-engineering/eaglecybernest/"
@@ -588,7 +592,7 @@
    "final_url": "https://www.fgcu.edu/eng/dendritic-institute/",
    "hash": "f9be56355ff5389d873dcd09b3f6d753ee980b43133aac157b4943134b47da87",
    "last_changed": "2026-10-22T22:16:38+00:00",
-   "last_checked": "2026-11-30T23:04:12+00:00",
+   "last_checked": "2026-12-01T05:18:49+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/dendritic-institute/"
@@ -598,7 +602,7 @@
    "final_url": "https://www.fgcu.edu/eng/graduateprograms/computer-science-ms/",
    "hash": "bd2dc5bd15f6a3fe293ca482fe620c686edd06389724c2b6f2ce46741785d799",
    "last_changed": "2026-10-22T22:16:39+00:00",
-   "last_checked": "2026-11-30T23:04:14+00:00",
+   "last_checked": "2026-12-01T05:18:50+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/graduateprograms/computer-science-ms/"
@@ -608,7 +612,7 @@
    "final_url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/",
    "hash": "601ce229f4804963c7fac42dc784f3bd4fc0ce7c1cc1e5d7e69700804992a02c",
    "last_changed": "2026-10-22T18:23:14+00:00",
-   "last_checked": "2026-11-30T23:04:14+00:00",
+   "last_checked": "2026-12-01T05:18:51+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/"
@@ -618,7 +622,7 @@
    "final_url": "https://www.fgcu.edu/eng/constructionmanagement/",
    "hash": "0b7edf1f9bffc71396269c9d16fefcd824823bf11ccabf0c427c5136b074422e",
    "last_changed": "2026-10-22T22:16:41+00:00",
-   "last_checked": "2026-11-30T23:04:15+00:00",
+   "last_checked": "2026-12-01T05:18:52+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/constructionmanagement/"
@@ -628,7 +632,7 @@
    "final_url": "https://www.fgcu.edu/eng/dendritic-institute/",
    "hash": "f9be56355ff5389d873dcd09b3f6d753ee980b43133aac157b4943134b47da87",
    "last_changed": "2026-10-22T22:16:42+00:00",
-   "last_checked": "2026-11-30T23:04:16+00:00",
+   "last_checked": "2026-12-01T05:18:53+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/dendritic-institute/"
@@ -638,7 +642,7 @@
    "final_url": "https://www.fgcu.edu/eng/facultystaff/",
    "hash": "2db861a1b7086a7dcdaf2c1463d30d93fe4dd62f9d22def5f038505b21aebbd8",
    "last_changed": "2026-11-30T23:04:18+00:00",
-   "last_checked": "2026-11-30T23:04:18+00:00",
+   "last_checked": "2026-12-01T05:18:59+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/facultystaff/"
@@ -648,7 +652,7 @@
    "final_url": "https://www.fgcu.edu/eng/student-involvement/learning-hub/",
    "hash": "9734bac6726366646941380b16edaa679570e4c3dee2891073c5b2ed25fcf484",
    "last_changed": "2026-10-22T22:16:49+00:00",
-   "last_checked": "2026-11-30T23:04:19+00:00",
+   "last_checked": "2026-12-01T05:19:00+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/student-involvement/learning-hub/"
@@ -658,7 +662,7 @@
    "final_url": "https://www.fgcu.edu/eng/",
    "hash": "61fcd34b6baa256de34d90d7c6666333c45c8c8ccbc9886db783e82eee8ff05b",
    "last_changed": "2026-10-22T18:23:29+00:00",
-   "last_checked": "2026-11-30T23:04:20+00:00",
+   "last_checked": "2026-12-01T05:19:01+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/"
@@ -668,7 +672,7 @@
    "final_url": "https://www.fgcu.edu/eng/about/",
    "hash": "46783d70a37d57ad08bbb9423463c72a7067bae7e26af72d2ef1172668f4cc48",
    "last_changed": "2026-10-22T18:23:30+00:00",
-   "last_checked": "2026-11-30T23:04:20+00:00",
+   "last_checked": "2026-12-01T05:19:02+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/about/"
@@ -678,7 +682,7 @@
    "final_url": "https://www.fgcu.edu/academics/advising/",
    "hash": "f92367ed7155f24b2e88fad0f9d324d0ddd1fc78a9e5eb0e5d4fc0ce8d553d6e",
    "last_changed": "2026-11-30T23:04:21+00:00",
-   "last_checked": "2026-11-30T23:04:21+00:00",
+   "last_checked": "2026-12-01T05:19:03+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/advising/"
@@ -688,7 +692,7 @@
    "final_url": "https://www.fgcu.edu/eng/technology_recommendations",
    "hash": "b63b4997b71ac7ffdd5debc269f89ddc6ebff99c1bf43ff55940ef3dc619a880",
    "last_changed": "2026-10-22T18:23:32+00:00",
-   "last_checked": "2026-11-30T23:04:22+00:00",
+   "last_checked": "2026-12-01T05:19:04+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/technology_recommendations/"
@@ -698,7 +702,7 @@
    "final_url": "https://www.fgcu.edu/eng/wceawards",
    "hash": "5337d8b28c903e5af9c5d8dfffe1865c58ede4cc72a77660726640aac6b56d03",
    "last_changed": "2026-10-22T22:16:54+00:00",
-   "last_checked": "2026-11-30T23:04:24+00:00",
+   "last_checked": "2026-12-01T05:19:05+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/wceawards/"
@@ -708,7 +712,7 @@
    "final_url": "https://www.fgcu.edu/academics/advising/advising-resources-hub",
    "hash": "f2dfe90b4b9085cdcbb28a07211359bfa4b211816f59c7ff6391a273a09bec79",
    "last_changed": "2026-10-22T17:24:35+00:00",
-   "last_checked": "2026-11-30T23:04:24+00:00",
+   "last_checked": "2026-12-01T05:19:05+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/academics/advising/faq"
@@ -718,7 +722,7 @@
    "final_url": "https://www.fgcu.edu/academics/advising/advising-resources-hub-holds-key",
    "hash": "03797b21f66fe8d46d4629c1508ff4389b403a33d7a36b2d1a961ba1d8612505",
    "last_changed": "2026-10-22T17:24:36+00:00",
-   "last_checked": "2026-11-30T23:04:25+00:00",
+   "last_checked": "2026-12-01T05:19:07+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/academics/advising/holdskey"
@@ -728,7 +732,7 @@
    "final_url": "https://www.fgcu.edu/academics/advising/",
    "hash": "f92367ed7155f24b2e88fad0f9d324d0ddd1fc78a9e5eb0e5d4fc0ce8d553d6e",
    "last_changed": "2026-11-30T23:04:26+00:00",
-   "last_checked": "2026-11-30T23:04:26+00:00",
+   "last_checked": "2026-12-01T05:19:07+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/advising/"
@@ -738,7 +742,7 @@
    "final_url": "https://www.fgcu.edu/academics/advising/advising-resources-hub",
    "hash": "fcf81009c5a4f9d898251721e5e51f36d879c036c7761bedb7d42bd254b5f3af",
    "last_changed": "2026-10-22T17:24:38+00:00",
-   "last_checked": "2026-11-30T23:04:27+00:00",
+   "last_checked": "2026-12-01T05:19:09+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/advising/advisingsyllabus"
@@ -748,7 +752,7 @@
    "final_url": "https://www.fgcu.edu/academics/advising/advising-resources-hub",
    "hash": "16de32a2d59a3daffb9245c1cc712e599b7291a725b7ff83a506f169a62b9d21",
    "last_changed": "2026-10-22T17:24:39+00:00",
-   "last_checked": "2026-11-30T23:04:28+00:00",
+   "last_checked": "2026-12-01T05:19:09+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/advising/transientstudentinstructions"
@@ -758,7 +762,7 @@
    "final_url": "https://www.fgcu.edu/studentcomplaints/",
    "hash": "ef16ffb7b561ca79e3ad7ddeb0496bf08afb87042c2810c093c4ccbe270a8172",
    "last_changed": "2026-10-22T17:24:40+00:00",
-   "last_checked": "2026-11-30T23:04:29+00:00",
+   "last_checked": "2026-12-01T05:19:11+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/studentcomplaints/"
@@ -768,18 +772,18 @@
    "final_url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/bioengineering-bs",
    "hash": "adf412d3fc49105391ad0cc6eaba666283eb2c634c2bf1103ff318f62c4fc189",
    "last_changed": "2026-10-22T22:17:01+00:00",
-   "last_checked": "2026-11-30T23:04:31+00:00",
+   "last_checked": "2026-12-01T05:19:12+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/bioengineering-bs"
   },
   "pages/engineering_programs/bioengineering_bs/programs_bioengineering-bs.md": {
-   "etag": "\"1264e-66181d8f40878\"",
+   "etag": "\"1264e-6618a636eb220\"",
    "final_url": "https://catalog.fgcu.edu/programs/bioengineering-bs/",
    "hash": "a420565b1386d909fd09a03cef0ec11521c932971e68cbe5d04e23245f7462c7",
    "last_changed": "2026-10-22T17:24:42+00:00",
-   "last_checked": "2026-11-30T23:04:32+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:36:18 GMT",
+   "last_checked": "2026-12-01T05:19:13+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:47:41 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/bioengineering-bs/"
   },
@@ -788,18 +792,18 @@
    "final_url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/civileng-bsce",
    "hash": "b9db04d1d9d9094d0417dcbf771b96f465a93384073e02e26e7563d628d2d612",
    "last_changed": "2026-10-22T22:17:03+00:00",
-   "last_checked": "2026-11-30T23:04:33+00:00",
+   "last_checked": "2026-12-01T05:19:14+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/civileng-bsce"
   },
   "pages/engineering_programs/civil_engineering_bsce/programs_civil-engineering-bsce.md": {
-   "etag": "\"1468f-66181dcef9848\"",
+   "etag": "\"1468f-6618a673fd690\"",
    "final_url": "https://catalog.fgcu.edu/programs/civil-engineering-bsce/",
    "hash": "1fb349d42d8e158b2d03022c23d93210a2557d7c13401b4a82f51c794a02ad2a",
    "last_changed": "2026-10-22T17:24:44+00:00",
-   "last_checked": "2026-11-30T23:04:33+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:37:25 GMT",
+   "last_checked": "2026-12-01T05:19:14+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:48:45 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/civil-engineering-bsce/"
   },
@@ -808,68 +812,68 @@
    "final_url": "https://www.fgcu.edu/eng/computing-software-engineering/computerscience-bs",
    "hash": "8c183c33b021fdc6f8eb929e966013ea9e0d8948cb82d38d3ddf7dd1bd9f4434",
    "last_changed": "2026-10-22T22:17:05+00:00",
-   "last_checked": "2026-11-30T23:04:35+00:00",
+   "last_checked": "2026-12-01T05:19:16+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/computing-software-engineering/computerscience-bs"
   },
   "pages/engineering_programs/computer_science_bs/programs_computer-science-bs_ai_and_data_science_concentration.md": {
-   "etag": "\"1a19e-66181df41d930\"",
+   "etag": "\"1a19e-6618a6979fb98\"",
    "final_url": "https://catalog.fgcu.edu/programs/computer-science-bs/",
    "hash": "7f0c72072ee9c86232b8fe3399cf7c950bce5cb6da0f2abc2032b0a02131d32d",
    "last_changed": "2026-10-22T17:24:46+00:00",
-   "last_checked": "2026-11-30T23:04:35+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:38:04 GMT",
+   "last_checked": "2026-12-01T05:19:17+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:49:23 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/computer-science-bs/"
   },
   "pages/engineering_programs/computer_science_bs/programs_computer-science-bs_computer_science_no_concentration.md": {
-   "etag": "\"1a19e-66181df41d930\"",
+   "etag": "\"1a19e-6618a6979fb98\"",
    "final_url": "https://catalog.fgcu.edu/programs/computer-science-bs/",
    "hash": "7f0c72072ee9c86232b8fe3399cf7c950bce5cb6da0f2abc2032b0a02131d32d",
    "last_changed": "2026-10-22T17:24:47+00:00",
-   "last_checked": "2026-11-30T23:04:36+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:38:04 GMT",
+   "last_checked": "2026-12-01T05:19:18+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:49:23 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/computer-science-bs/"
   },
   "pages/engineering_programs/computer_science_bs/programs_computer-science-bs_concentrations.md": {
-   "etag": "\"1a19e-66181df41d930\"",
+   "etag": "\"1a19e-6618a6979fb98\"",
    "final_url": "https://catalog.fgcu.edu/programs/computer-science-bs/",
    "hash": "7f0c72072ee9c86232b8fe3399cf7c950bce5cb6da0f2abc2032b0a02131d32d",
    "last_changed": "2026-10-22T17:24:48+00:00",
-   "last_checked": "2026-11-30T23:04:37+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:38:04 GMT",
+   "last_checked": "2026-12-01T05:19:19+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:49:23 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/computer-science-bs/"
   },
   "pages/engineering_programs/computer_science_bs/programs_computer-science-bs_cybersecurity_concentration.md": {
-   "etag": "\"1a19e-66181df41d930\"",
+   "etag": "\"1a19e-6618a6979fb98\"",
    "final_url": "https://catalog.fgcu.edu/programs/computer-science-bs/",
    "hash": "7f0c72072ee9c86232b8fe3399cf7c950bce5cb6da0f2abc2032b0a02131d32d",
    "last_changed": "2026-10-22T17:24:49+00:00",
-   "last_checked": "2026-11-30T23:04:38+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:38:04 GMT",
+   "last_checked": "2026-12-01T05:19:20+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:49:23 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/computer-science-bs/"
   },
   "pages/engineering_programs/computer_science_bs/programs_computer-science-bs_requirements.md": {
-   "etag": "\"1a19e-66181df41d930\"",
+   "etag": "\"1a19e-6618a6979fb98\"",
    "final_url": "https://catalog.fgcu.edu/programs/computer-science-bs/",
    "hash": "7f0c72072ee9c86232b8fe3399cf7c950bce5cb6da0f2abc2032b0a02131d32d",
    "last_changed": "2026-10-22T17:24:50+00:00",
-   "last_checked": "2026-11-30T23:04:39+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:38:04 GMT",
+   "last_checked": "2026-12-01T05:19:21+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:49:23 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/computer-science-bs/"
   },
   "pages/engineering_programs/computer_science_bs/programs_computer-science-bs_software_engineering_concentration.md": {
-   "etag": "\"1a19e-66181df41d930\"",
+   "etag": "\"1a19e-6618a6979fb98\"",
    "final_url": "https://catalog.fgcu.edu/programs/computer-science-bs/",
    "hash": "7f0c72072ee9c86232b8fe3399cf7c950bce5cb6da0f2abc2032b0a02131d32d",
    "last_changed": "2026-10-22T17:24:51+00:00",
-   "last_checked": "2026-11-30T23:04:40+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:38:04 GMT",
+   "last_checked": "2026-12-01T05:19:22+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:49:23 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/computer-science-bs/"
   },
@@ -878,18 +882,18 @@
    "final_url": "https://www.fgcu.edu/eng/constructionmanagement/constructionmanagement-bs",
    "hash": "37a85abc6e44d84056e7722acf9814407cd53da5dae6ee97de341beb59a34b45",
    "last_changed": "2026-10-22T22:17:12+00:00",
-   "last_checked": "2026-11-30T23:04:42+00:00",
+   "last_checked": "2026-12-01T05:19:23+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/constructionmanagement/constructionmanagement-bs"
   },
   "pages/engineering_programs/construction_management_bscm/programs_construction-management-bscm.md": {
-   "etag": "\"10847-66181dfde1160\"",
+   "etag": "\"10847-6618a6a113a58\"",
    "final_url": "https://catalog.fgcu.edu/programs/construction-management-bscm/",
    "hash": "7779b4c7a35b2298ae149dfa4e50b9c10a34ddc2b9b1fa5b5f443dc61a22c703",
    "last_changed": "2026-10-22T17:24:53+00:00",
-   "last_checked": "2026-11-30T23:04:42+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:38:14 GMT",
+   "last_checked": "2026-12-01T05:19:23+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:49:33 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/construction-management-bscm/"
   },
@@ -898,18 +902,18 @@
    "final_url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/enve-bs",
    "hash": "6d797eb839bd756fa9398b536c6b0691a0ae6bbf30e275d1ccd16d8463931973",
    "last_changed": "2026-10-22T22:17:14+00:00",
-   "last_checked": "2026-11-30T23:04:44+00:00",
+   "last_checked": "2026-12-01T05:19:25+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/enve-bs"
   },
   "pages/engineering_programs/environmental_engineering_bsenve/programs_environmental-engineering-bsenve.md": {
-   "etag": "\"13181-66181e5920f30\"",
+   "etag": "\"13181-6618a6f8e41d8\"",
    "final_url": "https://catalog.fgcu.edu/programs/environmental-engineering-bsenve/",
    "hash": "7c50ba477dfb377b0501f681c74383e3a9765fa0cc1d3c29db0539c12499c5c5",
    "last_changed": "2026-10-22T17:24:55+00:00",
-   "last_checked": "2026-11-30T23:04:44+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:39:50 GMT",
+   "last_checked": "2026-12-01T05:19:25+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:51:05 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/environmental-engineering-bsenve/"
   },
@@ -918,7 +922,7 @@
    "final_url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/",
    "hash": "601ce229f4804963c7fac42dc784f3bd4fc0ce7c1cc1e5d7e69700804992a02c",
    "last_changed": "2026-10-22T18:23:55+00:00",
-   "last_checked": "2026-11-30T23:04:46+00:00",
+   "last_checked": "2026-12-01T05:19:27+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/"
@@ -928,7 +932,7 @@
    "final_url": "https://www.fgcu.edu/eng/constructionmanagement/",
    "hash": "0b7edf1f9bffc71396269c9d16fefcd824823bf11ccabf0c427c5136b074422e",
    "last_changed": "2026-10-22T22:17:17+00:00",
-   "last_checked": "2026-11-30T23:04:47+00:00",
+   "last_checked": "2026-12-01T05:19:27+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/constructionmanagement/"
@@ -938,28 +942,28 @@
    "final_url": "https://www.fgcu.edu/eng/graduateprograms/",
    "hash": "dff8385bcd755be977595463907bc6091e8ddd0248911047bd1c804d7374a213",
    "last_changed": "2026-10-22T22:17:18+00:00",
-   "last_checked": "2026-11-30T23:04:48+00:00",
+   "last_checked": "2026-12-01T05:19:29+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/graduateprograms/"
   },
   "pages/engineering_programs/graduate/programs_civil_engineering_ms.md": {
-   "etag": "\"d671-66181f001d7c0\"",
+   "etag": "\"d671-6618a795e7ac0\"",
    "final_url": "https://catalog.fgcu.edu/programs/ms-civengr/",
    "hash": "9e816c31cfd35410ae9e192ec69f259090287d4a6cdac9a3978d2decd783892c",
    "last_changed": "2026-10-22T17:24:59+00:00",
-   "last_checked": "2026-11-30T23:04:48+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:42:45 GMT",
+   "last_checked": "2026-12-01T05:19:29+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:53:49 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/ms-civengr/"
   },
   "pages/engineering_programs/graduate/programs_computer_science_ms.md": {
-   "etag": "\"ceec-66181dfa7f1e8\"",
+   "etag": "\"ceec-6618a69dbf1b8\"",
    "final_url": "https://catalog.fgcu.edu/programs/computer-science-ms/",
    "hash": "3ad5042343537922d4921fb169d367a1925caaff65c70a5cf38592fa69798174",
    "last_changed": "2026-10-22T17:25:00+00:00",
-   "last_checked": "2026-11-30T23:04:49+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:38:11 GMT",
+   "last_checked": "2026-12-01T05:19:30+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:49:29 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/computer-science-ms/"
   },
@@ -968,7 +972,7 @@
    "final_url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/bioengineering-minor",
    "hash": "2c32f579890b023937ca16f44823434f7c895da43aff98888becb3e4b93a629c",
    "last_changed": "2026-10-22T17:25:01+00:00",
-   "last_checked": "2026-11-30T23:04:51+00:00",
+   "last_checked": "2026-12-01T05:19:32+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/bioengineering-minor"
@@ -978,7 +982,7 @@
    "final_url": "https://www.fgcu.edu/eng/computing-software-engineering/computerscience-minor",
    "hash": "01e565cfa18509d3aeaf460693cdd77044525fd4c7e3312058f7e4e22c2e82a5",
    "last_changed": "2026-10-22T17:25:03+00:00",
-   "last_checked": "2026-11-30T23:04:52+00:00",
+   "last_checked": "2026-12-01T05:19:32+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/computing-software-engineering/computerscience-minor"
@@ -988,7 +992,7 @@
    "final_url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/enve-minor",
    "hash": "a5e02c3f20f3e5e3c584bef0e37209f87c5d9dd988da499b475387a3b75f6495",
    "last_changed": "2026-10-22T17:25:03+00:00",
-   "last_checked": "2026-11-30T23:04:53+00:00",
+   "last_checked": "2026-12-01T05:19:34+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/bioengineering-civilengineering-environmentalengineering/enve-minor"
@@ -998,18 +1002,18 @@
    "final_url": "https://www.fgcu.edu/eng/computing-software-engineering/softwareengineering-bs",
    "hash": "02a673092a0a3c5573a9296701fab9fdc98c70570d7a5be355864eadc2289f60",
    "last_changed": "2026-10-22T22:17:24+00:00",
-   "last_checked": "2026-11-30T23:04:54+00:00",
+   "last_checked": "2026-12-01T05:19:35+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/computing-software-engineering/softwareengineering-bs"
   },
   "pages/engineering_programs/software_engineering_bs/programs_software-engineering-bs.md": {
-   "etag": "\"11efb-66181f90d6cd0\"",
+   "etag": "\"11efb-6618a81ed2358\"",
    "final_url": "https://catalog.fgcu.edu/programs/software-engineering-bs/",
    "hash": "83e454e98f0000d6eb7f9570c2b103501cd21d2965ef41f17629ea85ff9bda36",
    "last_changed": "2026-10-22T17:25:05+00:00",
-   "last_checked": "2026-11-30T23:04:54+00:00",
-   "last_modified": "Mon, 30 Nov 2026 17:45:17 GMT",
+   "last_checked": "2026-12-01T05:19:35+00:00",
+   "last_modified": "Tue, 01 Dec 2026 03:56:13 GMT",
    "last_status": 200,
    "url": "https://catalog.fgcu.edu/programs/software-engineering-bs/"
   },
@@ -1018,7 +1022,7 @@
    "final_url": "https://www.fgcu.edu/eng/research/",
    "hash": "fb2dc4899c7474b834d2a50904bc40df23d354aa0e21b19627be2706bfebc59b",
    "last_changed": "2026-11-30T23:04:56+00:00",
-   "last_checked": "2026-11-30T23:04:56+00:00",
+   "last_checked": "2026-12-01T05:19:37+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/research/"
@@ -1028,7 +1032,7 @@
    "final_url": "https://www.fgcu.edu/eng/internships/community-employer-involvement",
    "hash": "245853b883116749bf3e5cb6b7a8d717c80cc646cca074da30ec1962d4980885",
    "last_changed": "2026-10-22T17:25:07+00:00",
-   "last_checked": "2026-11-30T23:04:58+00:00",
+   "last_checked": "2026-12-01T05:19:38+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/internships/community-employer-involvement"
@@ -1038,7 +1042,7 @@
    "final_url": "https://www.fgcu.edu/eng/internships/concrete-expo/",
    "hash": "96426e3afcad59e415310bb04366496d45e204b74a8313447d5e1a30a1fbb5ca",
    "last_changed": "2026-11-30T23:04:58+00:00",
-   "last_checked": "2026-11-30T23:04:58+00:00",
+   "last_checked": "2026-12-01T05:19:39+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/internships/concrete-expo/"
@@ -1048,7 +1052,7 @@
    "final_url": "https://www.fgcu.edu/eng/student-involvement/order-of-the-engineer/",
    "hash": "af3bcc7cccfbc20a246d4b8cb61416b360c54b980597861cebc931059e2d022a",
    "last_changed": "2026-10-22T22:17:29+00:00",
-   "last_checked": "2026-11-30T23:05:00+00:00",
+   "last_checked": "2026-12-01T05:19:40+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/student-involvement/order-of-the-engineer/"
@@ -1058,7 +1062,7 @@
    "final_url": "https://www.fgcu.edu/eng/student-involvement/wce-day/",
    "hash": "219d238338cd8bb377b4fe26d9b95716d07a579f7151aef4a6264615ba16f076",
    "last_changed": "2026-10-22T22:17:32+00:00",
-   "last_checked": "2026-11-30T23:05:01+00:00",
+   "last_checked": "2026-12-01T05:19:41+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/student-involvement/wce-day/"
@@ -1068,7 +1072,7 @@
    "final_url": "https://www.fgcu.edu/eng/internships/",
    "hash": "e79b21678cd251be4915b14e27c2cbdb6cc60777c1c4a9b07cc44ab8b40ba341",
    "last_changed": "2026-11-30T23:05:01+00:00",
-   "last_checked": "2026-11-30T23:05:01+00:00",
+   "last_checked": "2026-12-01T05:19:42+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/internships/"
@@ -1078,7 +1082,7 @@
    "final_url": "https://www.fgcu.edu/eng/research/",
    "hash": "fb2dc4899c7474b834d2a50904bc40df23d354aa0e21b19627be2706bfebc59b",
    "last_changed": "2026-11-30T23:05:02+00:00",
-   "last_checked": "2026-11-30T23:05:02+00:00",
+   "last_checked": "2026-12-01T05:19:43+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/research/"
@@ -1088,7 +1092,7 @@
    "final_url": "https://www.fgcu.edu/eng/student-involvement/",
    "hash": "96ad17c6c312e6f892864ccbf64feba32d7b3cfe1fb811cb8245b011761311b1",
    "last_changed": "2026-10-22T22:17:36+00:00",
-   "last_checked": "2026-11-30T23:05:04+00:00",
+   "last_checked": "2026-12-01T05:19:44+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/student-involvement/"
@@ -1098,7 +1102,7 @@
    "final_url": "https://www.fgcu.edu/eng/student-involvement/",
    "hash": "96ad17c6c312e6f892864ccbf64feba32d7b3cfe1fb811cb8245b011761311b1",
    "last_changed": "2026-10-22T22:17:37+00:00",
-   "last_checked": "2026-11-30T23:05:04+00:00",
+   "last_checked": "2026-12-01T05:19:45+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/student-involvement/"
@@ -1108,7 +1112,7 @@
    "final_url": "https://www.fgcu.edu/eng/student-involvement/",
    "hash": "96ad17c6c312e6f892864ccbf64feba32d7b3cfe1fb811cb8245b011761311b1",
    "last_changed": "2026-10-22T22:17:38+00:00",
-   "last_checked": "2026-11-30T23:05:05+00:00",
+   "last_checked": "2026-12-01T05:19:46+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/student-involvement/"
@@ -1118,7 +1122,7 @@
    "final_url": "https://www.fgcu.edu/eng/wce-news/",
    "hash": "7b955784863ac9b1b1f7ccf5274f613b8860b2c44ff60db9097eae156fdd074c",
    "last_changed": "2026-10-22T17:25:16+00:00",
-   "last_checked": "2026-11-30T23:05:07+00:00",
+   "last_checked": "2026-12-01T05:19:47+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/eng/wce-news/"
@@ -1128,7 +1132,7 @@
    "final_url": "https://www.fgcu.edu/governmentrelations/",
    "hash": "2bf5dc32fa5d3eb74b28125f22dbe0e92edf690212d1658eec5f03ad9f97c585",
    "last_changed": "2026-10-22T18:24:17+00:00",
-   "last_checked": "2026-11-30T23:05:07+00:00",
+   "last_checked": "2026-12-01T05:19:48+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/governmentrelations/"
@@ -1138,7 +1142,7 @@
    "final_url": "https://www.fgcu.edu/institutional-ethics-and-compliance/ethics/",
    "hash": "64a2f050905c82c32e417be219ae808ec94cd65414c0c5cb4dad53479fbeb65f",
    "last_changed": "2026-10-22T22:17:41+00:00",
-   "last_checked": "2026-11-30T23:05:09+00:00",
+   "last_checked": "2026-12-01T05:19:49+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/institutional-ethics-and-compliance/ethics/"
@@ -1148,7 +1152,7 @@
    "final_url": "https://www.fgcu.edu/stateauthorization/",
    "hash": "57742d595c5ccf1b5b0b600cd6b221c84e113cc4e67cc200452637e26ab9e311",
    "last_changed": "2026-10-22T22:17:42+00:00",
-   "last_checked": "2026-11-30T23:05:09+00:00",
+   "last_checked": "2026-12-01T05:19:50+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/stateauthorization/"
@@ -1158,7 +1162,7 @@
    "final_url": "https://www.fgcu.edu/adaptive/",
    "hash": "a5970784e3a8b4ccd6a79e00d7096cfd7031efd19a669572d7a6d4cb428b2f33",
    "last_changed": "2026-11-30T23:05:10+00:00",
-   "last_checked": "2026-11-30T23:05:10+00:00",
+   "last_checked": "2026-12-01T05:19:50+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/adaptive/"
@@ -1168,7 +1172,7 @@
    "final_url": "https://www.fgcu.edu/counseling-and-psychological-services/",
    "hash": "4a18878dcb63a8462779f923d0e3ba07b259b44577388461ed57cc2b812426ff",
    "last_changed": "2026-10-22T22:17:44+00:00",
-   "last_checked": "2026-11-30T23:05:12+00:00",
+   "last_checked": "2026-12-01T05:19:52+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/counseling-and-psychological-services/"
@@ -1178,7 +1182,7 @@
    "final_url": "https://www.fgcu.edu/retention/",
    "hash": "da1c0e539877bf09b67f4c96ab5d5aa511e93c0dddd27898228a8d60ab798b3b",
    "last_changed": "2026-10-22T18:24:23+00:00",
-   "last_checked": "2026-11-30T23:05:13+00:00",
+   "last_checked": "2026-12-01T05:19:52+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/retention/"
@@ -1188,7 +1192,7 @@
    "final_url": "https://www.fgcu.edu/sg/",
    "hash": "528bc73beb0776d4676461662da0d2f55cc693f3aab289fc76251b89b0039b21",
    "last_changed": "2026-10-22T22:17:46+00:00",
-   "last_checked": "2026-11-30T23:05:14+00:00",
+   "last_checked": "2026-12-01T05:19:53+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/sg/"
@@ -1198,7 +1202,7 @@
    "final_url": "https://www.fgcu.edu/studentlife/",
    "hash": "8e63bc69a238d8814e336aa8d2d4d909a5b4abe50a320c354bb84249ecfc801d",
    "last_changed": "2026-10-22T18:24:27+00:00",
-   "last_checked": "2026-11-30T23:05:17+00:00",
+   "last_checked": "2026-12-01T05:19:55+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/studentlife/"
@@ -1208,7 +1212,7 @@
    "final_url": "https://www.fgcu.edu/studentlife/care/",
    "hash": "e556189b81a013926712f3bb897963adbe16819b9b6c3e9e52dce6c18e09baca",
    "last_changed": "2026-10-22T22:17:49+00:00",
-   "last_checked": "2026-11-30T23:05:19+00:00",
+   "last_checked": "2026-12-01T05:19:57+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/studentlife/care/"
@@ -1218,7 +1222,7 @@
    "final_url": "https://www.fgcu.edu/studentlife/dean_of_students/",
    "hash": "7438757e94c9f54fe8b99a20029eb2801cb89dd089796d08891604b637037be1",
    "last_changed": "2026-10-22T18:24:29+00:00",
-   "last_checked": "2026-11-30T23:05:20+00:00",
+   "last_checked": "2026-12-01T05:19:57+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/studentlife/dean_of_students/"
@@ -1228,7 +1232,7 @@
    "final_url": "https://www.fgcu.edu/studentlife/dean_of_students/bni",
    "hash": "e68d0ccd97748ea0c09456501c532f5c45170a28d82f43b11c3187b9f06d3379",
    "last_changed": "2026-10-22T18:24:30+00:00",
-   "last_checked": "2026-11-30T23:05:24+00:00",
+   "last_checked": "2026-12-01T05:19:58+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/studentlife/dean_of_students/bni/"
@@ -1238,7 +1242,7 @@
    "final_url": "https://www.fgcu.edu/studentlife/housing/",
    "hash": "7f988a2fd9517f5f8e5fb452ed1b7cda98d3073bc87864fc1fbbfefe52301f2d",
    "last_changed": "2026-10-22T22:17:51+00:00",
-   "last_checked": "2026-11-30T23:05:26+00:00",
+   "last_checked": "2026-12-01T05:19:59+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/studentlife/housing/"
@@ -1248,7 +1252,7 @@
    "final_url": "https://www.fgcu.edu/studentlife/studenthealth/",
    "hash": "f2d6a96db997363c697a90246688275f0905c9fecb4525f90f7512eeaf137d67",
    "last_changed": "2026-10-22T22:17:52+00:00",
-   "last_checked": "2026-11-30T23:05:27+00:00",
+   "last_checked": "2026-12-01T05:20:00+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/studentlife/studenthealth/"
@@ -1258,7 +1262,7 @@
    "final_url": "https://www.fgcu.edu/studentlife/studentorgs/",
    "hash": "e05af55f6b28c38a8159462228be8b033c3b699c2bf7baba8d77d1f938f1c05d",
    "last_changed": "2026-11-30T23:05:29+00:00",
-   "last_checked": "2026-11-30T23:05:29+00:00",
+   "last_checked": "2026-12-01T05:20:02+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/studentlife/studentorgs/"
@@ -1268,7 +1272,7 @@
    "final_url": "https://www.fgcu.edu/trio/",
    "hash": "0fe7c4efda158b6f32f2c23afe6a97b2747734c2978c206056bfdbed4fc212c0",
    "last_changed": "2026-10-22T22:17:55+00:00",
-   "last_checked": "2026-11-30T23:05:30+00:00",
+   "last_checked": "2026-12-01T05:20:02+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/trio/"
@@ -1276,13 +1280,13 @@
   "pages/student_life/www_fgcu_edu_university-recreation-and-wellness.md": {
    "etag": null,
    "final_url": "https://www.fgcu.edu/university-recreation-and-wellness/",
-   "hash": "3fb29f65b9b1300708d5fbce992b7340e77ffa1cfd98b138c427d1d768d1bed1",
-   "last_changed": "2026-11-30T23:05:31+00:00",
-   "last_checked": "2026-11-30T23:05:31+00:00",
+   "hash": "023691da4f234e17b84cef5cf5cf79afaaf1871a0d2a679654be8c6e28c94792",
+   "last_changed": "2026-12-01T05:20:04+00:00",
+   "last_checked": "2026-12-01T05:20:04+00:00",
    "last_modified": null,
    "last_status": 200,
    "url": "https://www.fgcu.edu/university-recreation-and-wellness/"
   }
  },
- "saved_at": "2026-11-30T23:09:07+00:00"
+ "saved_at": "2026-12-01T05:20:04+00:00"
 }
