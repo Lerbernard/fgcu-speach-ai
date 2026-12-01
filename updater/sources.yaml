@@ -31,6 +31,7 @@ pages:
 - url: https://www.fgcu.edu/academics/advising/
   path: pages/academics/www_fgcu_edu_academics_advising.md
   mode: auto
+  allow_shrink: true   # page redesigned as a link hub (2026-11)
 - url: https://www.fgcu.edu/academics/caa/
   path: pages/academics/www_fgcu_edu_academics_caa.md
   mode: auto
@@ -61,6 +62,7 @@ pages:
 - url: https://www.fgcu.edu/admissionsandaid/graduateadmissions/
   path: pages/admissions/www_fgcu_edu_admissionsandaid_graduateadmissions.md
   mode: auto
+  allow_shrink: true   # page redesigned (2026-11)
 - url: https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/
   path: pages/admissions/www_fgcu_edu_admissionsandaid_undergraduateadmissions.md
   mode: auto
@@ -90,7 +92,7 @@ pages:
   mode: auto
 - url: https://www.fgcu.edu/eng/computing-software-engineering/computerscience-minor/
   path: pages/engineering_departments/computing_software_engineering/eng_computing-software-engineering_computerscience-minor.md
-  mode: auto
+  mode: watch   # page now only links to the catalog; file keeps the catalog requirements
 - url: https://www.fgcu.edu/eng/computing-software-engineering/eaglecybernest/
   path: pages/engineering_departments/computing_software_engineering/eng_computing-software-engineering_eaglecybernest.md
   mode: auto
