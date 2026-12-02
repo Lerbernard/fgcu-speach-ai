@@ -257,9 +257,9 @@ a {
 @keyframes pop { 0% { opacity: 0; transform: translateY(10px) scale(0.98); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
 .page .bubble .who { display: flex; align-items: center; gap: 10px; text-transform: uppercase; letter-spacing: 0.13em; font-size: 10.5px; font-weight: 700; margin-bottom: 7px; opacity: 0.85; }
 .page .bubble p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word; }
-.page .bubble--you { align-self: flex-end; max-width: 88%; background: rgba(30,111,212,0.16); border: 1px solid rgba(30,111,212,0.42); color: #dce9ff; }
-.page .bubble--eagle { align-self: flex-start; max-width: 96%; background: rgba(13,143,91,0.14); border: 1px solid rgba(13,143,91,0.42); color: #e6f4ec; }
-.page .bubble--error { background: rgba(196,92,60,0.16); border: 1px solid rgba(196,92,60,0.45); color: #f3d4c8; }
+.page .bubble--you { align-self: flex-end; max-width: 88%; background: #0c263a; border: none; color: #dce9ff; }
+.page .bubble--eagle { align-self: flex-start; max-width: 96%; background: #082b1e; border: none; color: #e6f4ec; }
+.page .bubble--error { background: #2d2118; border: none; color: #f3d4c8; }
 .page .replay { background: none; border: none; color: #7fd4b0; font: inherit; font-size: 10.5px; letter-spacing: 0.08em; cursor: pointer; padding: 0; transition: color 0.2s; }
 .page .replay:hover:not(:disabled) { color: #b6f0d6; }
 .page .replay:disabled { opacity: 0.4; cursor: default; }
@@ -837,18 +837,15 @@ html, body { background: var(--bg); }
 :root[data-theme="light"] .page .textbox textarea::placeholder { color: var(--text-faint); }
 
 :root[data-theme="light"] .page .bubble--you {
-  background: rgba(43, 111, 212, 0.10);
-  border-color: rgba(43, 111, 212, 0.35);
+  background: #cedde9;
   color: #143a72;
 }
 :root[data-theme="light"] .page .bubble--eagle {
-  background: rgba(15, 155, 99, 0.10);
-  border-color: rgba(15, 155, 99, 0.35);
+  background: #cae3d9;
   color: #0b3a28;
 }
 :root[data-theme="light"] .page .bubble--error {
-  background: rgba(196, 92, 60, 0.12);
-  border-color: rgba(196, 92, 60, 0.40);
+  background: #e4dad3;
   color: #7a3322;
 }
 :root[data-theme="light"] .page .foot { color: var(--text-faint); }
