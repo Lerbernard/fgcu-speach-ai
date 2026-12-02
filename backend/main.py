@@ -881,6 +881,28 @@ def _strip_code(answer: str, lang: str = "English") -> str:
         return _CODE_REFUSAL.get(lang, _CODE_REFUSAL["English"])
     return cleaned
 
+_MD_BOLD_RE = re.compile(r"(\*\*|__)(?=\S)(.+?)(?<=\S)\1")
+_MD_ITALIC_RE = re.compile(r"(?<![\w*])\*(?=[^\s*])(.+?)(?<=[^\s*])\*(?![\w*])")
+_MD_HEADING_RE = re.compile(r"^[ \t]*#{1,6}[ \t]+", re.M)
+_MD_STAR_BULLET_RE = re.compile(r"^([ \t]*)\*[ \t]+", re.M)
+_MD_INLINE_CODE_RE = re.compile(r"`([^`\n]+)`")
+
+def _strip_markdown(answer: str) -> str:
+    """The app shows answers as plain text and reads them aloud, but the model
+    sometimes formats them anyway ("**abadir@fgcu.edu**"), and the asterisks
+    showed up on screen. Remove emphasis, heading marks and inline-code ticks,
+    and turn "* item" bullets into "- item". A lone asterisk ("3 * 4", a
+    footnote star) is left alone, and so are single underscores, which appear
+    in e-mail addresses and file names."""
+    if not answer or not any(c in answer for c in "*_#`"):
+        return answer
+    out = _MD_BOLD_RE.sub(r"\2", answer)
+    out = _MD_ITALIC_RE.sub(r"\1", out)
+    out = _MD_HEADING_RE.sub("", out)
+    out = _MD_STAR_BULLET_RE.sub(r"\1- ", out)
+    out = _MD_INLINE_CODE_RE.sub(r"\1", out)
+    return out
+
 import difflib
 
 def _sentences(text: str):
@@ -1385,7 +1407,7 @@ def answer_question(question: str, history=None, correct=True):
         if not _no_match(relaxed) and not _abstained(relaxed):
             response = relaxed
 
-    answer = _dedup_followup(_strip_code(str(response), ui_lang), history)
+    answer = _dedup_followup(_strip_markdown(_strip_code(str(response), ui_lang)), history)
     return answer, ui_lang
 
 def chat():
