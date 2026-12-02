@@ -12,3 +12,6 @@ backend/ingest_state.*.json
 *.local
 !.env.example
 *.pem
+
+# Local binaries (e.g. the cloudflared tunnel), never committed
+*.exe
