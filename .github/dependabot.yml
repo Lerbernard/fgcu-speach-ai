@@ -6,11 +6,20 @@ updates:
     directory: /frontend
     schedule:
       interval: weekly
+    ignore:
+      # typescript-eslint (used by eslint-config-next) doesn't support TypeScript 7
+      # yet, so lint fails on it. Drop this once typescript-eslint does.
+      - dependency-name: "typescript"
+        versions: [">=7"]
 
   - package-ecosystem: pip
     directory: /backend
     schedule:
       interval: weekly
+    ignore:
+      # llama-index-postprocessor-cohere-rerank (0.11.0, the newest) needs cohere<7.
+      - dependency-name: "cohere"
+        versions: [">=7"]
 
   - package-ecosystem: pip
     directory: /updater
