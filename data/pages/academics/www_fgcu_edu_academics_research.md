@@ -79,6 +79,8 @@ Guidelines on Establishing and Reviewing Centers & Institutes at FGCU Policy 2.0
 
 **NEW:** Agreement Disclosure Form
 
+**NEW:** Guidance for Large Project Awards
+
 * All Active Awards
 
   All Active Awards
