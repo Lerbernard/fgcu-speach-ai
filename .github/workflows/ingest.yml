@@ -33,11 +33,11 @@ jobs:
       # Check out the newest main, not the commit that triggered the run: a run
       # queued behind another ingest would otherwise start from an
       # ingest_state.json without that run's record and re-ingest its files.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 

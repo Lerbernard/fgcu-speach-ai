@@ -30,11 +30,11 @@ jobs:
     steps:
       # create-pull-request authenticates with its own token input, so the
       # updater steps never need the token in .git/config.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
           cache: pip
@@ -62,7 +62,7 @@ jobs:
           fi
 
       - name: Open or update the pull request
-        uses: peter-evans/create-pull-request@v6
+        uses: peter-evans/create-pull-request@v8
         with:
           branch: auto/data-update
           base: main
