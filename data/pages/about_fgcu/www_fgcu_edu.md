@@ -12,9 +12,9 @@ Apply to FGCU
 
 Financial Aid
 
-### Congratulations Class of 2026
+### Fall 2026 Commencement Livestream
 
-We're excited to celebrate our graduates! See all the details for fall commencement, including streaming of the three ceremonies Dec. 5 - 6 at Alico Arena.
+We're excited to celebrate the Class of 2026! Watch graduates cross the Alico Arena stage Dec. 5-6 as commencement ceremonies stream here.
 
 ### FGCU by the Numbers
 
