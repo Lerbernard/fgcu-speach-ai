@@ -210,7 +210,7 @@
 
   Adjunct, College of Engineering
 
-  HOLMES 0421
+  HOLMES 0323
 
   clieber@fgcu.edu
 * Construction Management
