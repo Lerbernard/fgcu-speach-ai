@@ -14,7 +14,7 @@ python-dotenv==1.2.4
 httpx==0.28.1
 
 # --- RAG stack ---
-pinecone==7.3.0
+pinecone==10.3.0
 llama-index-core==0.14.22
 llama-index-vector-stores-pinecone==0.8.0
 llama-index-llms-groq==0.7.0
