@@ -5,7 +5,7 @@
 # Versions pinned to the ones you tested with.
 
 # --- web server ---
-fastapi==0.165.0
+fastapi==0.165.1
 uvicorn==0.48.0
 python-multipart==0.0.34     # required by FastAPI for the /transcribe file upload
 python-dotenv==1.2.4
