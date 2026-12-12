@@ -62,7 +62,7 @@
 
   Content & Digital Marketing Coordinator
 
-  REED 0163B
+  HOLMES 0203A
 
   239-745-4429
 
@@ -817,7 +817,7 @@
 
   SH 0203
 
-  239-590-7786
+  239-590-1272
 
   csunny@fgcu.edu
 * Lab Managers

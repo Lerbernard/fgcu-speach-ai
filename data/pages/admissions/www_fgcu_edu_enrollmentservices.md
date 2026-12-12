@@ -90,25 +90,25 @@ SEE MORE DATES
 
 Important Upcoming Dates
 
-04
+15
 
-Degree Conferral - Fall 2026 (Session II)
+First day to Apply for Graduation - Summer 2027 (Session C)
 
-04
+15
 
-Degree Conferral - Fall 2026 (Session I)
+First day to Apply for Graduation - Summer 2027 (Session I)
 
-04
+15
 
-Finals End - Fall 2026 (Full Term)
+First day to Apply for Graduation - Summer 2027 (Session II)
 
-04
+15
 
-Last Day of the Semester - Fall 2026 (Full Term)
+First day to Apply for Graduation - Fall 2027 (Full Term)
 
-04
+15
 
-Degree Conferral - Fall 2026 (Full Term)
+First day to Apply for Graduation - Fall 2027 (Session I)
 
 ## Our Location
 
