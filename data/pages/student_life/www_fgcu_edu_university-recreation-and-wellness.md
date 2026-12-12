@@ -18,7 +18,7 @@ Registrations
 
 ### Today's Hours
 
- Aquatics Center: 8:00am - 8:00pm University Recreation & Wellness Center: 6:00am - 11:00pm ROC: Sunrise - 11:00pm SoVi Pool: 12:00pm - 5:00pm Waterfront: 12:00pm - 5:00pm Rec Field 1: Sunrise - Sunset Rec Field 2: Sunrise - Sunset |
+ Aquatics Center: 8:00am - 7:00pm University Recreation & Wellness Center: CLOSED ROC: Sunrise - 11:00pm SoVi Pool: CLOSED Waterfront: CLOSED Rec Field 1: Sunrise - Sunset Rec Field 2: Sunrise - Sunset |
 
 Operating HoursLIGHTNING STATUS
 

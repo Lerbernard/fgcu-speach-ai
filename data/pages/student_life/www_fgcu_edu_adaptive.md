@@ -67,7 +67,7 @@ Access the Clockwork Portal for Note Taking and Scheduling Tests
 
 Office Hours
 
-Fall Semester
+Spring Semester
 
 Monday-Friday: 8:00 am-5:00 pm
 
@@ -77,7 +77,7 @@ Monday-Friday: 8:00am-5:00pm
 
 **Note:** Adaptive Services will be closed when the University is closed
 
-Fall Testing Hours Starting August 17th
+Spring Testing Hours Starting Monday, January 11th
 
 Monday-Thursday: 7:30 am-5:45 pm
 
