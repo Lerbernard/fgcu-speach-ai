@@ -12,9 +12,11 @@ Apply to FGCU
 
 Financial Aid
 
-### Congratulations Class of 2026
+### Once an Eagle, Always an Eagle
 
-We're excited to celebrate our graduates! See all the details for fall commencement, including streaming of the three ceremonies Dec. 5 - 6 at Alico Arena.
+Relive the magic of our fall 2026 commencement ceremonies!
+
+WATCH NOW
 
 ### FGCU by the Numbers
 

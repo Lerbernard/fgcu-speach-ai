@@ -90,26 +90,6 @@ SEE MORE DATES
 
 Important Upcoming Dates
 
-04
-
-Degree Conferral - Fall 2026 (Session II)
-
-04
-
-Degree Conferral - Fall 2026 (Session I)
-
-04
-
-Finals End - Fall 2026 (Full Term)
-
-04
-
-Last Day of the Semester - Fall 2026 (Full Term)
-
-04
-
-Degree Conferral - Fall 2026 (Full Term)
-
 ## Our Location
 
 **Enrollment Services**
