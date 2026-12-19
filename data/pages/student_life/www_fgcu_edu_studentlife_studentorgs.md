@@ -58,16 +58,17 @@ FIND GROUPS ON EAGLELINK
   * Eagle Link Training Videos
 * RSO Registration
 
-  * **How to re-register an existing RSO for 2025-2026?**
-    * Re-registering an RSO - Re-registration for 2025-2026 has closed, re-registration will open again in March 2026.
+  * **How to re-register an existing RSO for 2026-2027?**
+    * Re-registering an RSO - Re-registration for 2026-202 has closed, re-registration will open again in March 2027.
   * **How to register a new RSO?**
-    * Registration for a new RSO will open in March 2026.
+    * Registration for a new RSOs for Spring 2027 is open. The deadline to submit is January 24, 2027.
 
-      * *Please note if you would like the RSO to continue to be active for Fall 2026-Spring 2027 you will have to complete the re-registration process in March 2026*
+      * *Please note if you would like the RSO to continue to be active for Fall 2027-Spring 2028 you will have to complete the re-registration process in March 2027*
+    * New RSO Registration Checklist Spring 2027
     * Example Constitution
   * **Reach out the OSI by emailing osi@fgcu.edu**
-  * **RSO Training Spring 2025 for 2025-2026 Officers**
-    * *Please note that if you complete training for Spring 2026 New RSO Training you will also need to complete training in April 2026 if the RSO wants to be active for Fall 2026-2027*
+  * **RSO Training Spring 2027 for 2026-2027 Officers**
+    * *Please note that if you complete training for Spring 2027 New RSO Training you will also need to complete training in April 2027 if the RSO wants to be active for Fall 2027-2028*
 * Eagle Link Resources
 
   * Learn more about maximizing Eagle Link for your Events and Activities with these **How To Videos**
