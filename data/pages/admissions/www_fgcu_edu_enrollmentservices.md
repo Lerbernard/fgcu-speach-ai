@@ -90,25 +90,17 @@ SEE MORE DATES
 
 Important Upcoming Dates
 
-04
+30
 
-Degree Conferral - Fall 2026 (Session II)
+Last Day to Mail Payment - Spring 2027 (Full Term)
 
-04
+30
 
-Degree Conferral - Fall 2026 (Session I)
+Last Day to Mail Payment - Spring 2027 (Session A)
 
-04
+30
 
-Finals End - Fall 2026 (Full Term)
-
-04
-
-Last Day of the Semester - Fall 2026 (Full Term)
-
-04
-
-Degree Conferral - Fall 2026 (Full Term)
+Last Day to Mail Payment - Spring 2027 (Session I)
 
 ## Our Location
 

@@ -86,7 +86,7 @@ GRADUATE STUDENT RESOURCES
 Graduate Programs and Departments that want to highlight their event on our calendar must submit their event here for approval.
 
 ## Connect With Our Team
-Laura Piccione is our Graduate Admissions Counselor. She is here to assist you throughout the admissions process and connect you with key resources throughout campus. A graduate of High Point University, she earned her Bachelor of Science in Psychology and Music in 2023.  In her free time, Laura sings throughout Southwest Florida at various venues and enjoys playing video games, reading, and exploring all that the region has to offer.”
+Laura Piccione is our Graduate Admissions Counselor - here to assist you through the admissions process and connect you with resources throughout campus. A graduate of High Point University, she earned her Bachelor of Science in Psychology and Music in 2023.  In her free time, Laura sings throughout Southwest Florida at various venues and enjoys playing video games, reading, and exploring all that the region has to offer.”
 
 Laura Piccione
 
