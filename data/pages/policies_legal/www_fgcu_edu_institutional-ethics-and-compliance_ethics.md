@@ -160,6 +160,10 @@ Quick Reference Guide for Managers
   * Sponsored Travel: Internal Audit and Research and Sponsored Programs (foreign travel)
   * Sponsored Research or Extramural Proposals: Research and Sponsored Programs
   * Activities with a Foreign Entity: Research and Sponsored Programs
+
+  Office of Institutional Ethics and Compliance Florida Gulf Coast University Edwards Hall 114 10501 FGCU Boulevard, South
+
+  Telephone: 239-745-4366 or TTY: 711 Email: oiec@fgcu.edu
 * Where can I find the disclosure form? When I do need to submit the form?
 
   The link for the annual disclosure is sent via email to the employee's FGCU email account. The email will provide the deadline for submission.

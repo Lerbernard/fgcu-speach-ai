@@ -12,9 +12,9 @@ Apply to FGCU
 
 Financial Aid
 
-### Congratulations Class of 2026
+### Wings Up for the Holidays
 
-We're excited to celebrate our graduates! See all the details for fall commencement, including streaming of the three ceremonies Dec. 5 - 6 at Alico Arena.
+Join us in spreading cheer across Southwest Florida this season. Every act of service helps our community shine. Happy holidays from FGCU!
 
 ### FGCU by the Numbers
 

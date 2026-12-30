@@ -4,7 +4,6 @@ U.A. Whitaker College of Engineering
 239-590-1362
 ldecastrosilva@fgcu.edu
 ETI 0112D
-Data Science, Artificial Intelligence, Natural Computing, Entrepreneurship
 
 **Education**
 - Ph.D. in Computer Engineering State University of Campinas, UNICAMP, Brazil

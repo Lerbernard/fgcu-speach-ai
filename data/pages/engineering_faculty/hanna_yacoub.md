@@ -4,8 +4,10 @@ Department of Computing & Software Engineering
 239-745-4791
 yhanna@fgcu.edu
 HOLMES 0126B
-cybersecurity, Post-Quantum Cryptography (PQC), embedded systems, and critical infrastructure security, with an emphasis on developing practical security solutions for resource-constrained devices and cyber-physical environments. His broader research interests include Internet of Things (IoT) security, Cyber-Physical Systems (CPS), smart grid security, 5G and next-generation networks, and secure wireless communications.
 Dr. Yacoub Hanna joined Florida Gulf Coast University (FGCU) as a Visiting Assistant Professor in the Department of Computing & Software Engineering in the fall of 2026. Previously, he served as a Graduate Research Assistant in the Department of Electrical and Computer Engineering at Florida International University (FIU), where he conducted research in the Advanced Wireless and Security (ADWISE) Lab. Dr. Hanna graduated from FIU in 2026 with a Ph.D. in Electrical & Computer Engineering. He also received his Master of Science in Computer Engineering from FIU in 2025 and his Bachelor of Science in 2020, graduating magna cum laude with a minor in Mathematical Sciences.
+Dr. Hanna's research focuses on cybersecurity, Post-Quantum Cryptography (PQC), embedded systems, and critical infrastructure security, with an emphasis on developing practical security solutions for resource-constrained devices and cyber-physical environments. His broader research interests include Internet of Things (IoT) security, Cyber-Physical Systems (CPS), smart grid security, 5G and next-generation networks, and secure wireless communications.
+Dr. Hanna teaches courses in Computer Security and Digital Systems and Architecture at FGCU. He also actively conducts research and mentors students, emphasizing hands-on learning, practical experimentation, and real-world applications of cybersecurity and computing technologies.
+Personal Website: https://yacoubhanna.github.io/
 
 **Education**
 - Ph.D. in Electrical and Computer Engineering, FIU, Florida, USA
