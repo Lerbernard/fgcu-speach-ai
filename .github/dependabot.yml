@@ -20,6 +20,10 @@ updates:
       # llama-index-postprocessor-cohere-rerank (0.11.0, the newest) needs cohere<7.
       - dependency-name: "cohere"
         versions: [">=7"]
+      # llama-index-vector-stores-pinecone 0.8.0 needs pinecone<8 (0.10.0, the newest,
+      # needs <10), and ingest.yml pins pinecone too. Raise all three together.
+      - dependency-name: "pinecone"
+        versions: [">=8"]
 
   - package-ecosystem: pip
     directory: /updater

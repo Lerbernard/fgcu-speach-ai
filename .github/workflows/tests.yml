@@ -4,6 +4,13 @@ name: Tests
 
 on:
   pull_request:
+    # The daily data update (update-data.yml) changes only these files, and no test
+    # reads them. GitHub also holds every run on that pull request for approval,
+    # because github-actions[bot] opens it, so the runs only ever showed as errors.
+    paths-ignore:
+      - "data/**"
+      - "updater/state.json"
+      - "updater/last_report.md"
   push:
     branches: [main]
     paths:
