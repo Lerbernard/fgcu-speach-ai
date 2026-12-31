@@ -123,8 +123,8 @@ Class Absence Notice Request Form courtesy of Student Care Services
 
   | Quest Lab Work | Price |
   | Comp. Metabolic Panel | $8.00 |
-  | Lipid Panel | $8.00 |
-  | Hemoglobin A1C | $9.00 |
+  | Lipid Panel | $9.00 |
+  | Hemoglobin A1C | $10.00 |
   | Thyroxine FREE T4 | $5.00 |
   | Thyroid stimulating hormone TSH | $7.00 |
   | Blood Count; complete CBC | $8.00 |
@@ -150,13 +150,13 @@ Class Absence Notice Request Form courtesy of Student Care Services
   PRICE
 
   | **STD/STI Testing** | PRICE |
-  | HIV Antigen and Antibodies 4th Gen. | $19.00 |
-  | Chlamydia | $15.00 |
-  | Gonorrhea | $15.00 |
+  | HIV Antigen and Antibodies 4th Gen. | $21.00 |
+  | Chlamydia | $16.00 |
+  | Gonorrhea | $16.00 |
   | Syphilis | $6.00\* Additional charges may incur |
   | Hepatitis B (HBcAb) | $11.00 |
-  | Hepatitis B (HBsAg) | $8.00 |
-  | Hepatitis C | $14.00 |
+  | Hepatitis B (HBsAg) | $9.00 |
+  | Hepatitis C | $15.00 |
 
   Immunizations
 

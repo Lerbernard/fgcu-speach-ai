@@ -757,8 +757,6 @@
 
   ldecastrosilva@fgcu.edu
 
-  Data Science, Artificial Intelligence, Natural Computing, Entrepreneurship
-
   **Devasenapathy, Deepa**
 
   HOLMES 0126A
@@ -784,8 +782,6 @@
   239-745-4791
 
   yhanna@fgcu.edu
-
-  cybersecurity, Post-Quantum Cryptography (PQC), embedded systems, and critical infrastructure security, with an emphasis on developing practical security solutions for resource-constrained devices and cyber-physical environments. His broader research interests include Internet of Things (IoT) security, Cyber-Physical Systems (CPS), smart grid security, 5G and next-generation networks, and secure wireless communications.
 
   HOLMES 0307
 
@@ -817,7 +813,7 @@
 
   SH 0203
 
-  239-590-7786
+  239-590-1272
 
   csunny@fgcu.edu
 * Lab Managers
@@ -861,6 +857,16 @@
   239-745-4972
 
   ldhernandez@fgcu.edu
+
+  **Venza-Colon, Celia**
+
+  Lab Coordinator II
+
+  AB9 0413
+
+  239-590-1063
+
+  cvenzacolon@fgcu.edu
 * DENDRITIC: A Human-Centered Artificial Intelligence and Data Science Institute
 
   Administration

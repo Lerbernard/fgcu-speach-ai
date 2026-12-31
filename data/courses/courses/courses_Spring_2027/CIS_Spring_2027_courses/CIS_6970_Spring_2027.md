@@ -7,7 +7,7 @@ Course: Thesis (3 credits) | CRN: 17096
 Schedule: Class: Online (Virtual)
 Session: Full Term
 
-CIS 6970 Spring 2027 — Instructor: STAFF
+CIS 6970 Spring 2027 — Instructor: Dhakal, Sudip
 Course: Thesis (3 credits) | CRN: 17097
 Schedule: Class: Online (Virtual)
 Session: Full Term
@@ -17,7 +17,7 @@ Course: Thesis (3 credits) | CRN: 17114
 Schedule: Class: Online (Virtual)
 Session: Full Term
 
-CIS 6970 Spring 2027 — Instructor: STAFF
+CIS 6970 Spring 2027 — Instructor: de Castro Silva, Leandro
 Course: Thesis (3 credits) | CRN: 17191
 Schedule: Class: Online (Virtual)
 Session: Full Term

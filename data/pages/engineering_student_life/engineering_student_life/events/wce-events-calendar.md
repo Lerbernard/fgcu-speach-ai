@@ -4,23 +4,23 @@
 
 Official dates from the U.A. Whitaker College of Engineering events calendar. When another page gives a different date for one of these events, these dates are the current ones.
 
-**Holmes is Your Home**
-Holmes is Your Home — August 19, 2026 (2:00 pm - 4:00 pm). Location: Holmes Hall Lawn. Whether you're an incoming student or a returning one, Holmes is Your Home is a great way to connect with the U.A. Whitaker College of Engineering (WCE). Learn about WCE Registered Student Organizations (RSOs) and resources, lean into your competitive side with activities and games, and enjoy some free snacks! This is a great chance to mingle with students in our majors, meet your faculty, and get excited for the new semester.
+**Engineers Week (E-Week)**
+Engineers Week (E-Week) — February 21, 2027. Location: Holmes Hall. Engineers Week is part of a national, annual celebration of engineering. Throughout the week, students can attend a series of events put on by student organizations and the U.A. Whitaker College of Engineering.
 
-**WCE Chapter One**
-WCE Chapter One — August 28, 2026 (11:00 am - 1:00 pm). Location: Holmes Hall. This event is for all incoming students majoring in bioengineering, civil engineering, computer science, construction management, environmental engineering, and software engineering. Stop by Holmes Hall to meet your peers, connect with resources, and put together a toolkit to help you succeed in your first semester.
-
-**Stock Development Day**
-Stock Development Day — September 2, 2026 (4:30 pm - 5:45 pm). Start off the semester by connecting with the Associated Builders & Contractors (ABC) student chapter and hearing from industry leaders about the latest updates on the construction market in Southwest Florida.
+**Alumni Mixer**
+Alumni Mixer — February 25, 2027 (4:00 pm). Location: Academic Building 9. Join FGCU U.A. Whitaker College of Engineering alumni, recruiters, and faculty for a post-Career Expo networking mixer on Thursday, February 25, 2027. Reconnect with fellow Eagles and build local industry connections.
 
 **WCE Career Expo**
-WCE Career Expo — October 6, 2026 (9:00 am - 12:00 pm). Location: Cohen Student Union Ballroom & 201. Whether you're looking for a job or internship in the fields of engineering, computing, and construction, or you just want to learn what companies are out there, stop by the WCE Career Expo! This year, we will also have a Resource Room. Explore advanced degree options and learn about alumni opportunities. All majors and years are encouraged to attend; no experience necessary. Don't forget to bring copies of your resume and prepare your elevator pitch! Stop by Career Development Services or an RSO career fair prep event to help you put your best foot forward.
+WCE Career Expo — February 25, 2027 (10:00 am - 4:00 pm). Location: Cohen Student Union Ballroom. Meet top engineering, computing, and construction recruiters at the FGCU U.A. Whitaker College of Engineering Career Expo. Open to all majors and class years seeking internships, full-time roles, and industry connections in the Cohen Student Union.
 
-**Concrete Expo**
-Concrete Expo — October 27, 2026. Location: Cohen Student Union Ballroom. Concrete Exposure Day brings together FGCU, the Florida Department of Transportation, and the Florida Concrete & Products Association to highlight the latest practices in the concrete industry. Students can explore real-world applications of their degree, see demonstrations, and hear from industry experts. The event also offers valuable networking opportunities.
+**Order of the Engineer & Computer Science Induction Ceremony**
+Order of the Engineer & Computer Science Induction Ceremony — March 18, 2027 (5:00 pm - 7:00 pm). Location: Cohen Student Union Ballroom. The Obligation of the Engineer is a creed similar to the oath attributed to Hippocrates (460-377 B.C.), generally taken by medical graduates and which sets forth an ethical code. The Obligation, likewise, contains parts of the Canon of Ethics of major engineering societies. Initiates voluntarily pledge to uphold the standards and dignity of the engineering profession and to serve humanity by making the best use of Earth’s precious wealth. Accepting this responsibility is a formal way of accepting a calling to the profession. Those who accept this responsibility are presented with a stainless-steel ring to wear as a constant reminder of the commitment they have made.
 
-**AI Day**
-AI Day — November 2, 2026.
+**Give Day 2027**
+Give Day 2027 — March 24, 2027. Every year, FGCU Give Day brings the Eagle community together for a 24-hour period where students, faculty, staff, alumni, families and friends raise funds for the university in support of initiatives that directly support FGCU students.
 
-**WCE Showcase**
-WCE Showcase — December 4, 2026. Location: Holmes Hall.
+**SunChase Solar Go-Kart Races**
+SunChase Solar Go-Kart Races — April 10, 2027 (7:00 am - 2:00 pm). The SunChase Solar Go-Kart Challenge at FGCU is an annual STEM and renewable energy competition where high school teams design, build, and race solar-powered go-karts on FGCU Boulevard.
+
+**WCE Day**
+WCE Day — April 21, 2027 (9:00 am - 1:00 pm). Location: Alico Arena. WCE Day is a college-wide celebration showcasing the achievements of our students, faculty, and staff, featuring a scholarly showcase of student projects and innovative faculty research and celebrating our upcoming graduates.
