@@ -90,18 +90,6 @@ SEE MORE DATES
 
 Important Upcoming Dates
 
-30
-
-Last Day to Mail Payment - Spring 2027 (Full Term)
-
-30
-
-Last Day to Mail Payment - Spring 2027 (Session A)
-
-30
-
-Last Day to Mail Payment - Spring 2027 (Session I)
-
 04
 
 Graduating Student Survey Ends (Tentative) - Fall 2026 (Full Term)

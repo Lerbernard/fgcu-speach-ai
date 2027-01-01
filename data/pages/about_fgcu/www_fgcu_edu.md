@@ -12,9 +12,11 @@ Apply to FGCU
 
 Financial Aid
 
-### Wings Up for the Holidays
+### Ringing in the New Year
 
-Join us in spreading cheer across Southwest Florida this season. Every act of service helps our community shine. Happy holidays from FGCU!
+Happy New Year, Eagles! We're ready to soar into the spring 2027 semester. For important dates and deadlines, view our academic calendar.
+
+View the academic calendar
 
 ### FGCU by the Numbers
 
